@@ -14,3 +14,5 @@ Set memory, temporary-directory and concurrency budgets from the actual machine 
 Treat filenames and SQL identifiers as structured trusted inputs. Bind values where supported, and allowlist/quote identifiers with the actual engine's rules. Avoid string interpolation of arbitrary paths into SQL.
 
 Publish versioned artifacts with source hashes, schema/query identity, counts and rejects. Verify output content before a completion manifest. Test decimal/time/null round trips, duplicate keys, high fan-out, spill, cancellation and restart. Compare representative queries and business totals, not just file existence or total row count.
+
+For DuckDB 2.0, distinguish embedded access from Quack/server execution, review extension/parser/trigger trust, and test binding/storage compatibility during an upgrade. Async I/O benefits depend on supported formats and execution paths. Apply untrusted-input restrictions only to that scope; trusted external-data pipelines need their permitted file/network capabilities. The 2026-11-16 research baseline is 2.0.0 LTS; verify current primary release documentation when a later task requests latest.

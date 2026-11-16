@@ -1,8 +1,8 @@
 # CanonFlow skills
 
-53 portable agent skills for language-specific functional development, data engineering, knowledge systems, Linux operations, automation, verification and technical communication.
+56 portable agent skills for language-specific functional development, data engineering, knowledge systems, Linux operations, automation, verification and technical communication.
 
-The collection refreshes all 40 skills from [ArunNotFound/functional-skills](https://github.com/ArunNotFound/functional-skills/tree/f9909563a3607c7f15bada12a8ac83020f1038aa), adds applicable lessons from the CanonFlow Assay projects, and introduces 13 skills covering six source works and seven missing building blocks. Skill guidance supports the user's chosen project and tools; it does not impose a universal functional profile or grant permission to publish, deploy or run untrusted commands.
+The collection refreshes all 40 skills from [ArunNotFound/functional-skills](https://github.com/ArunNotFound/functional-skills/tree/f9909563a3607c7f15bada12a8ac83020f1038aa), adds applicable lessons from the CanonFlow Assay projects, and initially introduced 13 skills covering six source works and seven missing building blocks. Three additional PostgreSQL, DuckDB 2.0 and OpenSearch engineering skills bring the current collection to 56. Skill guidance supports the user's chosen project and tools; it does not impose a universal functional profile or grant permission to publish, deploy or run untrusted commands.
 
 ## Find a skill
 
@@ -11,7 +11,7 @@ Browse the [complete catalogue](docs/catalog.md), [migration map](docs/migration
 ```text
 skills/
   languages/       fsharp csharp typescript javascript python rust swift kotlin java cpp dart
-  data/            pipelines oracle parquet-duckdb search retrieval governance architecture
+  data/            pipelines oracle postgres duckdb parquet-duckdb opensearch search retrieval governance architecture
   knowledge/       ontologies graphs memory
   engineering/     domain-modeling verification security
   systems/linux/
@@ -52,6 +52,8 @@ Verifier readiness, static observations, executed verification and application a
 ## Sources and scope
 
 See the [source register](docs/source-register.json) for source revisions, reviewed file digests and all ten local PDF identities. The [source review](docs/source-review.md) explains duplicate/rendering treatment, source coverage and attribution. Public content is original synthesis and adapted user-authorized skill material; no PDFs, extracted book chapters, credentials, private source, local toolchains or Assay artifacts are included.
+
+The [database extension](docs/database-assays.md) connects the PostgreSQL, DuckDB 2.0 and OpenSearch skills to their Assay profiles, broader research and native validation evidence.
 
 ## Validate and contribute
 

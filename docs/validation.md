@@ -4,9 +4,9 @@ Scope: this skill collection and its local tooling. These results do not requali
 
 ## Collection and installation
 
-Run `python3 scripts/collection.py validate` and `python3 -m unittest discover -s tests -v` from the repository root. The validator checks 53 catalogue entries, matching frontmatter/folder names, skill coverage, regular resource files, local links and portable self-contained skill references. It does not fetch external URLs.
+Run `python3 scripts/collection.py validate` and `python3 -m unittest discover -s tests -v` from the repository root. The validator checks 56 catalogue entries, matching frontmatter/folder names, skill coverage, regular resource files, local links and portable self-contained skill references. It does not fetch external URLs.
 
-The regression suite exercises all 53 real skills installed into a temporary flat destination with resource byte preservation, plus category selection, dry-run, unknown input, existing-folder refusal, broken/cross-skill links, unlisted skills, path/symlink refusal, copy/publish failure rollback, CLI selection and card-generation boundaries. No test installs into global agent folders.
+The regression suite exercises all 56 real skills installed into a temporary flat destination with resource byte preservation, plus category selection, dry-run, unknown input, existing-folder refusal, broken/cross-skill links, unlisted skills, path/symlink refusal, copy/publish failure rollback, CLI selection and card-generation boundaries. No test installs into global agent folders.
 
 The system skill-creator `quick_validate.py` is also run against every SKILL.md during the initial review. It checks SKILL.md format; it is not a vendored runtime dependency or a behavioral proof.
 
@@ -18,7 +18,7 @@ The report lists Pass, Fail or Unavailable per lane. Missing toolchains do not c
 
 The CI job runs validation, regression tests and example checks on Ubuntu with Python, Node and .NET installed. This repository's local review does not claim that a future hosted CI run has already passed.
 
-Initial local results and tool versions are recorded in [validation-results.json](validation-results.json). Runtime logs and generated cards live under ignored `artifacts/` locally; no temporary compiler environment or package is shipped.
+Initial local results and tool versions are recorded in [validation-results.json](validation-results.json). The current database extension has its own [validation and source record](database-assays.md). Runtime logs and generated cards live under ignored `artifacts/` locally; no temporary compiler environment or package is shipped.
 
 ## Manual checks and gaps
 

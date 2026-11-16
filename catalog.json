@@ -59,6 +59,16 @@
       ]
     },
     {
+      "name": "duckdb-engineering",
+      "category": "data/duckdb",
+      "path": "skills/data/duckdb/duckdb-engineering",
+      "description": "Build or review DuckDB 2.0 analytical pipelines and embedded/server integrations with explicit data, resource, extension and recovery boundaries.",
+      "sources": [
+        "assay:DuckDBAssay",
+        "database-research:2026-11-16"
+      ]
+    },
+    {
       "name": "elasticsearch-ndjson-bulk-load-sota",
       "category": "data/search",
       "path": "skills/data/search/elasticsearch-ndjson-bulk-load-sota",
@@ -466,6 +476,16 @@
       ]
     },
     {
+      "name": "opensearch-engineering",
+      "category": "data/opensearch",
+      "path": "skills/data/opensearch/opensearch-engineering",
+      "description": "Design, implement or review OpenSearch mappings, retrieval, bulk ingestion, security and recovery using the actual self-hosted or managed-service contract.",
+      "sources": [
+        "assay:OpenSearchAssay",
+        "database-research:2026-11-16"
+      ]
+    },
+    {
       "name": "oracle19c-to-elasticsearch-etl-sota",
       "category": "data/pipelines",
       "path": "skills/data/pipelines/oracle19c-to-elasticsearch-etl-sota",
@@ -490,6 +510,16 @@
       "description": "Build reproducible Parquet and DuckDB transformations with explicit schemas, join cardinalities, spill budgets, and lineage.",
       "sources": [
         "functional-skills:parquet-duckdb-joinhouse-sota"
+      ]
+    },
+    {
+      "name": "postgres-engineering",
+      "category": "data/postgres",
+      "path": "skills/data/postgres/postgres-engineering",
+      "description": "Design, implement or review PostgreSQL schemas, transactions, migrations, access controls and recovery using the project version and explicit operational evidence.",
+      "sources": [
+        "assay:PostgresAssay",
+        "database-research:2026-11-16"
       ]
     },
     {

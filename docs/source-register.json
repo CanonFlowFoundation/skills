@@ -664,5 +664,103 @@
       "sha256": "f93c6c0f5573fbbc89aaeb0ada17bdb9cdbf94431f31722c88cb0988c164a2cc",
       "pages": 14
     }
+  ],
+  "databaseAssays": [
+    {
+      "name": "PostgresAssay",
+      "repository": "https://github.com/CanonFlow-Assay/PostgresAssay",
+      "revision": "58dfcef0cb6188593bb1c8ca5ba52e029dc25fc6",
+      "reviewedAt": "2026-11-16",
+      "reviewedFiles": [
+        {
+          "path": "README.md",
+          "sha256": "e31e648a1ffb02ddcef6e1615b1b51f3b237e4c1bbaf55a7770cb96447413a01"
+        },
+        {
+          "path": "CONTRACT.md",
+          "sha256": "9f745e160a7b5c466a575dcc889dda7f62f9e3dde58bc7831dbe31c1fe11e763"
+        },
+        {
+          "path": "toolchain.json",
+          "sha256": "c88fd70718bc2b1b322b1067bb757ddbd82a5e9406cecb14f7a3eec514fdb327"
+        },
+        {
+          "path": "docs/best-practices.md",
+          "sha256": "c754a1044c38892f2206e8dfe9a91f9a52582d50f440ac504cc474c6ee6c7869"
+        },
+        {
+          "path": "docs/sources.json",
+          "sha256": "49d480bd590ec2f0c4f337f89fea38da5eace625d7ef4f86262c42b7d446ad1f"
+        },
+        {
+          "path": "docs/qualification.json",
+          "sha256": "fce5a578f747f6e20d00587c8ea2dd931ff1c9ddff08b4721f4b701e4c130c63"
+        }
+      ]
+    },
+    {
+      "name": "DuckDBAssay",
+      "repository": "https://github.com/CanonFlow-Assay/DuckDBAssay",
+      "revision": "937f1228fc17ca03a5750ea419071e66b2e914ef",
+      "reviewedAt": "2026-11-16",
+      "reviewedFiles": [
+        {
+          "path": "README.md",
+          "sha256": "3d58a7c30f47de32e8dc64ba0006ce2cf1e2fd144e1a9bf164dab9f11fe31cac"
+        },
+        {
+          "path": "CONTRACT.md",
+          "sha256": "9f745e160a7b5c466a575dcc889dda7f62f9e3dde58bc7831dbe31c1fe11e763"
+        },
+        {
+          "path": "toolchain.json",
+          "sha256": "74a791a9fcc55dff7ee33ddfe4d7e7e90872a02fbfe1789ca5bf127f3f93077a"
+        },
+        {
+          "path": "docs/best-practices.md",
+          "sha256": "ef3c56f80be4010f0f0fc7df1ae9f46ebb998d7885d0c3fae6bfc03a8824038a"
+        },
+        {
+          "path": "docs/sources.json",
+          "sha256": "466c329d15caeca3c2b74b3499e31e6037e18db543b8820daac85c2ce332a331"
+        },
+        {
+          "path": "docs/qualification.json",
+          "sha256": "de7319b98068c7801b851578f31de82a1a8cecbc3a1e35d32f842636cf0919ec"
+        }
+      ]
+    },
+    {
+      "name": "OpenSearchAssay",
+      "repository": "https://github.com/CanonFlow-Assay/OpenSearchAssay",
+      "revision": "ee66ebc5fa0fe140aa9c0b9190431f949862f058",
+      "reviewedAt": "2026-11-16",
+      "reviewedFiles": [
+        {
+          "path": "README.md",
+          "sha256": "08b3cc4f0061c3712a3a22fa1d3519e21af27d76d77afcd31f31773dce625bb2"
+        },
+        {
+          "path": "CONTRACT.md",
+          "sha256": "9f745e160a7b5c466a575dcc889dda7f62f9e3dde58bc7831dbe31c1fe11e763"
+        },
+        {
+          "path": "toolchain.json",
+          "sha256": "695ae172a008c3a04a05b058352f750eb2e42004a0dccbbcba7d272f8e8efa0a"
+        },
+        {
+          "path": "docs/best-practices.md",
+          "sha256": "fa7a2f3cc1b9a6f5940dd88af6fe5a07f7e8b24692ddac3f7d957b3be5db173e"
+        },
+        {
+          "path": "docs/sources.json",
+          "sha256": "818d9cdd0745946d67c9c662a79ae5f76a7eafbe08b60813c06abe917b8e6643"
+        },
+        {
+          "path": "docs/qualification.json",
+          "sha256": "b27653f3ba396df9c5bf8dbbd9cb250e5b4f2e3df9bd0baf9859ae300e09d019"
+        }
+      ]
+    }
   ]
 }

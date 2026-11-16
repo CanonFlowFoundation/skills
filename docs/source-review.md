@@ -26,6 +26,10 @@ The base architecture contains 14 views. A4/BW and Dark files reflow related mat
 
 Each distinct work has one skill. Page references use one-based PDF positions and can differ from printed page numbers. Guidance is written in original language and distinguishes book concepts from modern engineering extensions, such as hybrid retrieval and authorization evaluation. The source register contains relative corpus filenames, hashes and page counts, never book text or a dependency on the author's absolute local paths.
 
+## Database extension
+
+Three additional PostgreSQL, DuckDB and OpenSearch skills use the separately recorded database Assay revisions and researched source/admission ledgers. Each skill is mirrored in its Assay repository and remains usable independently. See [database extension](database-assays.md) for scope, validation and explicit native/production distinctions. Initial PDF and 40-skill provenance records remain historical identities rather than being relabelled as new evidence.
+
 ## Refresh policy
 
 Check current primary documentation for a package/API/toolchain at the time of use. A recorded source revision does not make a historical recommendation current. Revisit a skill when a concrete decision fails, an underlying contract changes, or new evidence demonstrates a gap; avoid accumulating universal rules from isolated incidents.
