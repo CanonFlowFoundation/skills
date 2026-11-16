@@ -1,0 +1,668 @@
+{
+  "schemaVersion": 1,
+  "functionalSkills": {
+    "repository": "https://github.com/ArunNotFound/functional-skills",
+    "revision": "f9909563a3607c7f15bada12a8ac83020f1038aa",
+    "migration": [
+      {
+        "sourcePath": "elasticsearch-ndjson-bulk-load-sota/SKILL.md",
+        "destination": "skills/data/search/elasticsearch-ndjson-bulk-load-sota/SKILL.md",
+        "name": "elasticsearch-ndjson-bulk-load-sota",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": []
+      },
+      {
+        "sourcePath": "etl-data-quality-observability-sota/SKILL.md",
+        "destination": "skills/data/pipelines/etl-data-quality-observability-sota/SKILL.md",
+        "name": "etl-data-quality-observability-sota",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": []
+      },
+      {
+        "sourcePath": "etl-source-basis-sota/SKILL.md",
+        "destination": "skills/data/pipelines/etl-source-basis-sota/SKILL.md",
+        "name": "etl-source-basis-sota",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": []
+      },
+      {
+        "sourcePath": "fsharp-argu-idiomatic-cli/SKILL.md",
+        "destination": "skills/languages/fsharp/fsharp-argu-idiomatic-cli/SKILL.md",
+        "name": "fsharp-argu-idiomatic-cli",
+        "legacyFrontmatterAlias": "argu-cli",
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": [
+          "api.md",
+          "attributes.md",
+          "integration.md"
+        ]
+      },
+      {
+        "sourcePath": "fsharp-bounded-pipelines-backpressure-sota/SKILL.md",
+        "destination": "skills/languages/fsharp/fsharp-bounded-pipelines-backpressure-sota/SKILL.md",
+        "name": "fsharp-bounded-pipelines-backpressure-sota",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": []
+      },
+      {
+        "sourcePath": "fsharp-concurrency-async-parallelism-sota/SKILL.md",
+        "destination": "skills/languages/fsharp/fsharp-concurrency-async-parallelism-sota/SKILL.md",
+        "name": "fsharp-concurrency-async-parallelism-sota",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": []
+      },
+      {
+        "sourcePath": "fsharp-concurrency-library-compass-sota/SKILL.md",
+        "destination": "skills/languages/fsharp/fsharp-concurrency-library-compass-sota/SKILL.md",
+        "name": "fsharp-concurrency-library-compass-sota",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": []
+      },
+      {
+        "sourcePath": "fsharp-etl-implementation-sota/SKILL.md",
+        "destination": "skills/languages/fsharp/fsharp-etl-implementation-sota/SKILL.md",
+        "name": "fsharp-etl-implementation-sota",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": []
+      },
+      {
+        "sourcePath": "fsharp-etl-runtime-performance-sota/SKILL.md",
+        "destination": "skills/languages/fsharp/fsharp-etl-runtime-performance-sota/SKILL.md",
+        "name": "fsharp-etl-runtime-performance-sota",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": []
+      },
+      {
+        "sourcePath": "fsharp-oracle-data-access/SKILL.md",
+        "destination": "skills/languages/fsharp/fsharp-oracle-data-access/SKILL.md",
+        "name": "fsharp-oracle-data-access",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": []
+      },
+      {
+        "sourcePath": "fsharp-vs-frontier/SKILL.md",
+        "destination": "skills/languages/fsharp/fsharp-vs-frontier/SKILL.md",
+        "name": "fsharp-vs-frontier",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": [
+          "references/translation-guide.md"
+        ]
+      },
+      {
+        "sourcePath": "fsharp-working-set/SKILL.md",
+        "destination": "skills/languages/fsharp/fsharp-working-set/SKILL.md",
+        "name": "fsharp-working-set",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": [
+          "assets/card-template.html",
+          "fsharp-working-set.html",
+          "references/catalogue.json",
+          "references/selection-guide.md",
+          "scripts/build_card.py"
+        ]
+      },
+      {
+        "sourcePath": "functional-csharp/SKILL.md",
+        "destination": "skills/languages/csharp/functional-csharp/SKILL.md",
+        "name": "functional-csharp",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": [
+          "references/csharp14-features.md",
+          "references/discriminated-unions.md",
+          "references/errors-and-nullability.md",
+          "references/pattern-matching.md",
+          "references/pipelines-and-expressions.md",
+          "references/records-and-immutability.md"
+        ]
+      },
+      {
+        "sourcePath": "functional-domain-modeling/SKILL.md",
+        "destination": "skills/engineering/domain-modeling/functional-domain-modeling/SKILL.md",
+        "name": "functional-domain-modeling",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": [
+          "references/boundaries-and-architecture.md",
+          "references/constrained-types.md",
+          "references/effects-and-errors.md",
+          "references/workflows.md"
+        ]
+      },
+      {
+        "sourcePath": "idiomatic-code/SKILL.md",
+        "destination": "skills/engineering/domain-modeling/idiomatic-code/SKILL.md",
+        "name": "idiomatic-code",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": [
+          "references/concept-map.md",
+          "references/review-checklist.md"
+        ]
+      },
+      {
+        "sourcePath": "idiomatic-cpp/SKILL.md",
+        "destination": "skills/languages/cpp/idiomatic-cpp/SKILL.md",
+        "name": "idiomatic-cpp",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": []
+      },
+      {
+        "sourcePath": "idiomatic-java/SKILL.md",
+        "destination": "skills/languages/java/idiomatic-java/SKILL.md",
+        "name": "idiomatic-java",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": []
+      },
+      {
+        "sourcePath": "idiomatic-javascript/SKILL.md",
+        "destination": "skills/languages/javascript/idiomatic-javascript/SKILL.md",
+        "name": "idiomatic-javascript",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": [
+          "references/async.md",
+          "references/functions-and-immutability.md",
+          "references/modern-platform.md",
+          "references/modern-syntax.md",
+          "references/objects-collections-and-data.md",
+          "references/safety-without-types.md"
+        ]
+      },
+      {
+        "sourcePath": "idiomatic-kotlin/SKILL.md",
+        "destination": "skills/languages/kotlin/idiomatic-kotlin/SKILL.md",
+        "name": "idiomatic-kotlin",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": [
+          "references/collections-and-errors.md",
+          "references/coroutines-and-tooling.md",
+          "references/data-and-modeling.md",
+          "references/functions-and-extensions.md",
+          "references/null-safety.md",
+          "references/when-and-control-flow.md"
+        ]
+      },
+      {
+        "sourcePath": "idiomatic-powershell/SKILL.md",
+        "destination": "skills/automation/powershell/idiomatic-powershell/SKILL.md",
+        "name": "idiomatic-powershell",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": [
+          "references/error-handling.md",
+          "references/functions-and-parameters.md",
+          "references/modern-and-portable.md",
+          "references/output-and-streams.md",
+          "references/pipeline-and-objects.md",
+          "references/style-and-safety.md"
+        ]
+      },
+      {
+        "sourcePath": "idiomatic-python/SKILL.md",
+        "destination": "skills/languages/python/idiomatic-python/SKILL.md",
+        "name": "idiomatic-python",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": [
+          "references/async-and-tooling.md",
+          "references/data-modeling.md",
+          "references/errors-and-resources.md",
+          "references/functions-comprehensions-generators.md",
+          "references/match-and-idioms.md",
+          "references/typing-and-checking.md"
+        ]
+      },
+      {
+        "sourcePath": "idiomatic-rust/SKILL.md",
+        "destination": "skills/languages/rust/idiomatic-rust/SKILL.md",
+        "name": "idiomatic-rust",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": [
+          "references/error-handling.md",
+          "references/iterators-and-functional.md",
+          "references/ownership-and-borrowing.md",
+          "references/pattern-matching.md",
+          "references/traits-async-and-tooling.md",
+          "references/types-and-modeling.md"
+        ]
+      },
+      {
+        "sourcePath": "idiomatic-swift/SKILL.md",
+        "destination": "skills/languages/swift/idiomatic-swift/SKILL.md",
+        "name": "idiomatic-swift",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": [
+          "references/concurrency-and-tooling.md",
+          "references/errors-and-functional.md",
+          "references/optionals.md",
+          "references/pattern-matching.md",
+          "references/protocols-and-generics.md",
+          "references/value-types-and-modeling.md"
+        ]
+      },
+      {
+        "sourcePath": "idiomatic-typescript/SKILL.md",
+        "destination": "skills/languages/typescript/idiomatic-typescript/SKILL.md",
+        "name": "idiomatic-typescript",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": [
+          "references/discriminated-unions.md",
+          "references/immutability-and-pipelines.md",
+          "references/modern-ts-and-config.md",
+          "references/narrowing-and-guards.md",
+          "references/nullability-and-errors.md",
+          "references/types-and-inference.md"
+        ]
+      },
+      {
+        "sourcePath": "modern-linux-skills/idiomatic-bash/SKILL.md",
+        "destination": "skills/automation/bash/idiomatic-bash/SKILL.md",
+        "name": "idiomatic-bash",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": [
+          "references/streams-and-structured-data.md"
+        ]
+      },
+      {
+        "sourcePath": "modern-linux-skills/linux-boot-uki-sota/SKILL.md",
+        "destination": "skills/systems/linux/linux-boot-uki-sota/SKILL.md",
+        "name": "linux-boot-uki-sota",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": []
+      },
+      {
+        "sourcePath": "modern-linux-skills/linux-containers-namespaces-sota/SKILL.md",
+        "destination": "skills/systems/linux/linux-containers-namespaces-sota/SKILL.md",
+        "name": "linux-containers-namespaces-sota",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": []
+      },
+      {
+        "sourcePath": "modern-linux-skills/linux-networking-sota/SKILL.md",
+        "destination": "skills/systems/linux/linux-networking-sota/SKILL.md",
+        "name": "linux-networking-sota",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": []
+      },
+      {
+        "sourcePath": "modern-linux-skills/linux-observability-ebpf-sota/SKILL.md",
+        "destination": "skills/systems/linux/linux-observability-ebpf-sota/SKILL.md",
+        "name": "linux-observability-ebpf-sota",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": []
+      },
+      {
+        "sourcePath": "modern-linux-skills/linux-packaging-sota/SKILL.md",
+        "destination": "skills/systems/linux/linux-packaging-sota/SKILL.md",
+        "name": "linux-packaging-sota",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": []
+      },
+      {
+        "sourcePath": "modern-linux-skills/linux-permissions-acl-caps-sota/SKILL.md",
+        "destination": "skills/systems/linux/linux-permissions-acl-caps-sota/SKILL.md",
+        "name": "linux-permissions-acl-caps-sota",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": []
+      },
+      {
+        "sourcePath": "modern-linux-skills/linux-process-cgroups-sota/SKILL.md",
+        "destination": "skills/systems/linux/linux-process-cgroups-sota/SKILL.md",
+        "name": "linux-process-cgroups-sota",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": []
+      },
+      {
+        "sourcePath": "modern-linux-skills/linux-storage-filesystems-sota/SKILL.md",
+        "destination": "skills/systems/linux/linux-storage-filesystems-sota/SKILL.md",
+        "name": "linux-storage-filesystems-sota",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": []
+      },
+      {
+        "sourcePath": "modern-linux-skills/linux-systemd-sota/SKILL.md",
+        "destination": "skills/systems/linux/linux-systemd-sota/SKILL.md",
+        "name": "linux-systemd-sota",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": []
+      },
+      {
+        "sourcePath": "modern-linux-skills/linux-users-auth-hardening-sota/SKILL.md",
+        "destination": "skills/systems/linux/linux-users-auth-hardening-sota/SKILL.md",
+        "name": "linux-users-auth-hardening-sota",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": []
+      },
+      {
+        "sourcePath": "modern-linux-skills/modern-linux/SKILL.md",
+        "destination": "skills/systems/linux/modern-linux/SKILL.md",
+        "name": "modern-linux",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": []
+      },
+      {
+        "sourcePath": "oracle19c-to-elasticsearch-etl-sota/SKILL.md",
+        "destination": "skills/data/pipelines/oracle19c-to-elasticsearch-etl-sota/SKILL.md",
+        "name": "oracle19c-to-elasticsearch-etl-sota",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": []
+      },
+      {
+        "sourcePath": "oracle19c-tsv-extract-sota/SKILL.md",
+        "destination": "skills/data/oracle/oracle19c-tsv-extract-sota/SKILL.md",
+        "name": "oracle19c-tsv-extract-sota",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": []
+      },
+      {
+        "sourcePath": "parquet-duckdb-joinhouse-sota/SKILL.md",
+        "destination": "skills/data/parquet-duckdb/parquet-duckdb-joinhouse-sota/SKILL.md",
+        "name": "parquet-duckdb-joinhouse-sota",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": []
+      },
+      {
+        "sourcePath": "stylish-fsharp/SKILL.md",
+        "destination": "skills/languages/fsharp/stylish-fsharp/SKILL.md",
+        "name": "stylish-fsharp",
+        "legacyFrontmatterAlias": null,
+        "referenceDisposition": "Rewritten as focused decision guidance; original resources remain accessible at pinned upstream revision.",
+        "originalResources": [
+          "references/domain-modeling.md",
+          "references/errors-and-effects.md",
+          "references/flow-and-collections.md",
+          "references/functions.md",
+          "references/objects-async-perf.md",
+          "references/pattern-matching.md"
+        ]
+      }
+    ]
+  },
+  "assays": [
+    {
+      "name": "CSharpAssay",
+      "repository": "https://github.com/CanonFlow-Assay/CSharpAssay",
+      "revision": "94fa35239a84d538c220f9c41283d6becfa4fff5",
+      "workingTreeDirtyAtReview": false,
+      "reviewedFiles": [
+        {
+          "path": "README.md",
+          "sha256": "570b8ee4a7f01f0e526a807288aaecdb54d972d8ab2083fb40fa34ecfe631361"
+        },
+        {
+          "path": "docs/agent-overhaul/boundaries-and-output.md",
+          "sha256": "216c4b023f32f6ca3be75d3048f1f9bc8c6581446f295a2a2ebe42a9c680fd6b"
+        },
+        {
+          "path": "docs/functional-enforcement.md",
+          "sha256": "c1659aa3a61cce885e554193dda1fa066d5040d22ae9b4ec421e20bf57c23ae8"
+        }
+      ]
+    },
+    {
+      "name": "FSharpAssay",
+      "repository": "https://github.com/CanonFlow-Assay/FSharpAssay",
+      "revision": "d8ab77a90b137a270223bb91828bff245b6b04d7",
+      "workingTreeDirtyAtReview": false,
+      "reviewedFiles": [
+        {
+          "path": "README.md",
+          "sha256": "79ba037398059221e346fe7bd5951aca3213930c449ce8cb039aad711652aa36"
+        }
+      ]
+    },
+    {
+      "name": "TypeScriptAssay",
+      "repository": "https://github.com/CanonFlow-Assay/TypeScriptAssay",
+      "revision": "e046dd7e56baa47d16b84fba222d449696283ae1",
+      "workingTreeDirtyAtReview": false,
+      "reviewedFiles": [
+        {
+          "path": "README.md",
+          "sha256": "065b68714cfcf7563d1609727607c2d42a3d1bcc23c2eb10ea38d78dc19d79c0"
+        }
+      ]
+    },
+    {
+      "name": "JavaScriptAssay",
+      "repository": "https://github.com/CanonFlow-Assay/JavaScriptAssay",
+      "revision": "b719eb9001a9bd1d29c6758948149f60327b4289",
+      "workingTreeDirtyAtReview": false,
+      "reviewedFiles": [
+        {
+          "path": "README.md",
+          "sha256": "7115a29dfde13c4d386aca2add2d333e73e31e1baa3444c41501c34f4985b2cb"
+        }
+      ]
+    },
+    {
+      "name": "PythonAssay",
+      "repository": "https://github.com/CanonFlow-Assay/PythonAssay",
+      "revision": "6cf8addac1227d21ef23553ac6c04b0d6b003016",
+      "workingTreeDirtyAtReview": false,
+      "reviewedFiles": [
+        {
+          "path": "README.md",
+          "sha256": "8f4b4b67519630163d55a410db82405ef5dbf1d9d8718f4946fd8e18ac3625cc"
+        },
+        {
+          "path": "skills/functional-python/SKILL.md",
+          "sha256": "9f6748f9723dae188691ed4a122132015917e1ab055179d7d4891443970cbab6"
+        }
+      ]
+    },
+    {
+      "name": "RustAssay",
+      "repository": "https://github.com/CanonFlow-Assay/RustAssay",
+      "revision": "ec2f519a89f7d99a33d4b863d688025bc0527b02",
+      "workingTreeDirtyAtReview": false,
+      "reviewedFiles": [
+        {
+          "path": "README.md",
+          "sha256": "824e97fc8eceebb7ac2f9963ab0842bc23c09771e0879dffc2a869584032e72f"
+        },
+        {
+          "path": "skills/functional-rust/SKILL.md",
+          "sha256": "b0555390eaad5147605ecb81d098e9aad6e72d0d1001dc60f00a5c521b5781aa"
+        }
+      ]
+    },
+    {
+      "name": "SwiftAssay",
+      "repository": "https://github.com/CanonFlow-Assay/SwiftAssay",
+      "revision": "9b3fa61272d51869d6bd603fedc46231ed3f8cbf",
+      "workingTreeDirtyAtReview": false,
+      "reviewedFiles": [
+        {
+          "path": "README.md",
+          "sha256": "85bdc0be0bc70c8d774043db17fa85f0b52e370eaf4bde53d68e8444bafa8494"
+        },
+        {
+          "path": "skills/functional-swift/SKILL.md",
+          "sha256": "d1052e21528a2b441efe4b4c7518562c892c173cf6b9190457eba6285348f266"
+        }
+      ]
+    },
+    {
+      "name": "KotlinAssay",
+      "repository": "https://github.com/CanonFlow-Assay/KotlinAssay",
+      "revision": "a9d4de7866b25ebd7c36008aa566b46002ec3483",
+      "workingTreeDirtyAtReview": false,
+      "reviewedFiles": [
+        {
+          "path": "README.md",
+          "sha256": "d2f848afe951887a4c598b7ca1888ae4ab33bf776b46e4da0edb1a51c1278a15"
+        },
+        {
+          "path": "CONTRACT.md",
+          "sha256": "689539708630075b3bbbce4e4bdb4a7ab3643c4948b0c44dc70c29a7b85fcb16"
+        },
+        {
+          "path": "docs/functional-kotlin.md",
+          "sha256": "44cd4eb00aca92f860b7e8ec6f14552d3d54c585cb5be976b5d60f0f7bd884ce"
+        }
+      ]
+    },
+    {
+      "name": "DartAssay",
+      "repository": "https://github.com/CanonFlow-Assay/DartAssay",
+      "revision": "527cb8c2e9424a7190e1bba940d3b8bd0b15a6b0",
+      "workingTreeDirtyAtReview": false,
+      "reviewedFiles": [
+        {
+          "path": "README.md",
+          "sha256": "6bb903f911f8ac1be4ca23b451027af5f73ccde42806a948d185b92117db4749"
+        },
+        {
+          "path": "docs/FUNCTIONAL-DART-FLUTTER-PROFILE-v0.1.md",
+          "sha256": "62221d7c0c2a4cac6f0c2f3b329d420f916c5753afd8dc4783ad09e3af42fc97"
+        },
+        {
+          "path": "skills/dart-flutter-functional/SKILL.md",
+          "sha256": "5bd46bd37e6a6c31e7b55182fe10644303869d201c0739345bc34f2f65364687"
+        }
+      ]
+    },
+    {
+      "name": "HTML5Assay",
+      "repository": "https://github.com/CanonFlow-Assay/HTML5Assay",
+      "revision": "0e6a45b859734ecbaca13981483d195861de9cb5",
+      "workingTreeDirtyAtReview": false,
+      "reviewedFiles": [
+        {
+          "path": "README.md",
+          "sha256": "ac5f81c7e852d520c07952aca75cb115df9f2a44a75192488568675f977ffd2e"
+        },
+        {
+          "path": "docs/standards-and-limits.md",
+          "sha256": "4a4504fe87768f08580cd3579dcc360fec0f3ef250528833c45e861cceae340f"
+        }
+      ]
+    },
+    {
+      "name": "STEAssay",
+      "repository": "https://github.com/CanonFlow-Assay/STEAssay",
+      "revision": "c42a28f8eaa5dfcd5169f9008d59c1bfc1ccc2c2",
+      "workingTreeDirtyAtReview": false,
+      "reviewedFiles": [
+        {
+          "path": "README.md",
+          "sha256": "a50925738353f1fe3bd82d97c002406043194f54bc5dcc4b6c8872c926ea1c33"
+        },
+        {
+          "path": "docs/licensing-boundary.md",
+          "sha256": "75db1d318fcefc6e6373a9b3b898262e780b5ac33d4fb2f5b89f77e8fe1e1a05"
+        }
+      ]
+    },
+    {
+      "name": "SecurityAssay",
+      "repository": "https://github.com/CanonFlow-Assay/SecurityAssay",
+      "revision": "01baa48b498fcb3d92e693c2b53540539302048f",
+      "workingTreeDirtyAtReview": false,
+      "reviewedFiles": [
+        {
+          "path": "README.md",
+          "sha256": "6caca380571600cf37870d4587c1f311241c8dad5ea6d3b137fae2addab9199a"
+        }
+      ]
+    },
+    {
+      "name": "CSharpAssay.Playground",
+      "repository": "https://github.com/CanonFlow-Assay/CSharpAssay.Playground",
+      "revision": "9d45c0bce077989397e5bf1353794bc8bebb612e",
+      "workingTreeDirtyAtReview": false,
+      "reviewedFiles": [
+        {
+          "path": "README.md",
+          "sha256": "dd982f6bb226620994038ead96d2a3064290890b671edaf942776f036cbc315a"
+        }
+      ]
+    }
+  ],
+  "pdfs": [
+    {
+      "path": "An Introduction to Ontology Engineering.pdf",
+      "sha256": "151c02fc1f93c04edc73079170f2e1b0ad7dd345da05c19bc827f5185d25e64e",
+      "pages": 306
+    },
+    {
+      "path": "Christopher D Manning_ Prabhakar Raghavan_ Hinrich Schutze - Introduction to information retrieval (2008, Cambridge University Press) - libgen.lc.pdf",
+      "sha256": "1780769f34df29a463c3b317f8e4992ec05b94ec7f9aa5509257e3423bd73ac4",
+      "pages": 506
+    },
+    {
+      "path": "Designing Data-Intensive Applications, 2nd Edition (Martin Kleppmann, Chris Riccomini).pdf",
+      "sha256": "bca051a41972f71043cf17b4c072b3e22767c01e50a6d5144bc11978566aacb8",
+      "pages": 673
+    },
+    {
+      "path": "Estate_Memory_Architecture_Verified_v5.pdf",
+      "sha256": "f93c6c0f5573fbbc89aaeb0ada17bdb9cdbf94431f31722c88cb0988c164a2cc",
+      "pages": 14
+    },
+    {
+      "path": "Estate_Memory_Architecture_Verified_v5_A4_BW.pdf",
+      "sha256": "1a9d156b24f35e96eacad1bab2b6b3c2ac33fd08fd65e18dd855349560e3e624",
+      "pages": 24
+    },
+    {
+      "path": "Estate_Memory_Architecture_Verified_v5_Dark.pdf",
+      "sha256": "980c79fd92968e6043001974f01fabbf2f78b30ab85c2d43b4ba1d0a2b7bf60c",
+      "pages": 33
+    },
+    {
+      "path": "Knowledge Graphs Aidan Hogan, et al. (ACM Computing Surveys, 2021).pdf",
+      "sha256": "348d06999cd5fd039d31620f9552dba0ac34e9e16a614f88473a74591b9f438e",
+      "pages": 135
+    },
+    {
+      "path": "VERA-Memory-Atlas/sources/architecture-v5.pdf",
+      "sha256": "f93c6c0f5573fbbc89aaeb0ada17bdb9cdbf94431f31722c88cb0988c164a2cc",
+      "pages": 14
+    },
+    {
+      "path": "dama-international-dama-dmbok-2nd-edition-data-management-body-of-knowledge-technics-publications-2017pdf.pdf",
+      "sha256": "f1b3828d19d583b1d119d2c683a243de5f618d5dbf51197ee12c0b8856988980",
+      "pages": 783
+    },
+    {
+      "path": "learning-atlas/dist/sources/architecture-v5.pdf",
+      "sha256": "f93c6c0f5573fbbc89aaeb0ada17bdb9cdbf94431f31722c88cb0988c164a2cc",
+      "pages": 14
+    }
+  ]
+}

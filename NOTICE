@@ -1,0 +1,24 @@
+CanonFlow skills
+Copyright 2026 CanonFlow Foundation contributors
+
+This collection adapts and reorganizes functional-skills by ArunNotFound:
+https://github.com/ArunNotFound/functional-skills
+Source revision: f9909563a3607c7f15bada12a8ac83020f1038aa
+The repository owner requested and authorized this refresh and Apache-2.0 publication.
+
+Applicable design guidance is informed by CanonFlow Assay repositories.
+Revisions, source file identities, and migration details are in docs/source-register.json.
+
+Six distinct source works inform new, originally written guidance:
+- C. Maria Keet, An Introduction to Ontology Engineering, v1.5.
+- Christopher D. Manning, Prabhakar Raghavan, Hinrich Schütze,
+  Introduction to Information Retrieval (2008).
+- Martin Kleppmann and Chris Riccomini,
+  Designing Data-Intensive Applications, second edition.
+- DAMA International, DAMA-DMBOK, second edition (2017).
+- Aidan Hogan et al., Knowledge Graphs (2021).
+- Estate Memory Architecture Verified v5, supplied architecture and renderings.
+
+These source works are not relicensed by this repository. Their PDFs, extracted
+chapters and protected dictionaries are not distributed here. References do not
+imply endorsement by their authors or publishers.

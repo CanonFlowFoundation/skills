@@ -1,0 +1,525 @@
+{
+  "schemaVersion": 1,
+  "skills": [
+    {
+      "name": "application-change-lifecycle",
+      "category": "engineering/verification",
+      "path": "skills/engineering/verification/application-change-lifecycle",
+      "description": "Implement a requested application change while retaining prior requirements, real regression evidence, and bounded assessment.",
+      "sources": [
+        "assay:CSharpAssay",
+        "assay:FSharpAssay",
+        "assay:TypeScriptAssay",
+        "assay:JavaScriptAssay",
+        "assay:PythonAssay",
+        "assay:RustAssay",
+        "assay:SwiftAssay",
+        "assay:KotlinAssay",
+        "assay:DartAssay",
+        "assay:HTML5Assay",
+        "assay:STEAssay",
+        "assay:SecurityAssay",
+        "assay:CSharpAssay.Playground"
+      ]
+    },
+    {
+      "name": "controlled-technical-writing",
+      "category": "communication/technical-english",
+      "path": "skills/communication/technical-english/controlled-technical-writing",
+      "description": "Write or revise procedures and technical requirements using a project-owned vocabulary and explicit reader actions.",
+      "sources": [
+        "assay:STEAssay"
+      ]
+    },
+    {
+      "name": "dart-flutter-functional",
+      "category": "languages/dart",
+      "path": "skills/languages/dart/dart-flutter-functional",
+      "description": "Build Dart and Flutter features with a validated functional domain core, explicit effects, and a framework-owned UI shell.",
+      "sources": [
+        "assay:DartAssay"
+      ]
+    },
+    {
+      "name": "data-governance-management",
+      "category": "data/governance",
+      "path": "skills/data/governance/data-governance-management",
+      "description": "Define practical data ownership, stewardship, metadata, quality, and lifecycle controls tied to business use.",
+      "sources": [
+        "pdf:f1b3828d19d5"
+      ]
+    },
+    {
+      "name": "data-intensive-system-design",
+      "category": "data/architecture",
+      "path": "skills/data/architecture/data-intensive-system-design",
+      "description": "Design or review data systems using workload, consistency, evolution, recovery, and operational tradeoffs.",
+      "sources": [
+        "pdf:bca051a41972"
+      ]
+    },
+    {
+      "name": "elasticsearch-ndjson-bulk-load-sota",
+      "category": "data/search",
+      "path": "skills/data/search/elasticsearch-ndjson-bulk-load-sota",
+      "description": "Load Elasticsearch NDJSON with deterministic IDs, per-item result handling, bounded retries, and reviewed index cutover.",
+      "sources": [
+        "functional-skills:elasticsearch-ndjson-bulk-load-sota"
+      ]
+    },
+    {
+      "name": "estate-memory-architecture",
+      "category": "knowledge/memory",
+      "path": "skills/knowledge/memory/estate-memory-architecture",
+      "description": "Design or review provenance-preserving enterprise memory using Estate Memory v5 acquisition, formation, recall, and evolution contracts.",
+      "sources": [
+        "pdf:f93c6c0f5573"
+      ]
+    },
+    {
+      "name": "etl-data-quality-observability-sota",
+      "category": "data/pipelines",
+      "path": "skills/data/pipelines/etl-data-quality-observability-sota",
+      "description": "Define ETL reconciliation, rejects, lineage, and operational measurements tied to explicit data contracts.",
+      "sources": [
+        "functional-skills:etl-data-quality-observability-sota"
+      ]
+    },
+    {
+      "name": "etl-source-basis-sota",
+      "category": "data/pipelines",
+      "path": "skills/data/pipelines/etl-source-basis-sota",
+      "description": "Build a traceable source and decision basis for an ETL design or review rather than relying on generic best-practice claims.",
+      "sources": [
+        "functional-skills:etl-source-basis-sota"
+      ]
+    },
+    {
+      "name": "evidence-bounded-verification",
+      "category": "engineering/verification",
+      "path": "skills/engineering/verification/evidence-bounded-verification",
+      "description": "Design or interpret verifier evidence, receipts, scope completeness, and authority without overstating observed results.",
+      "sources": [
+        "assay:CSharpAssay",
+        "assay:FSharpAssay",
+        "assay:TypeScriptAssay",
+        "assay:JavaScriptAssay",
+        "assay:PythonAssay",
+        "assay:RustAssay",
+        "assay:SwiftAssay",
+        "assay:KotlinAssay",
+        "assay:DartAssay",
+        "assay:HTML5Assay",
+        "assay:STEAssay",
+        "assay:SecurityAssay",
+        "assay:CSharpAssay.Playground"
+      ]
+    },
+    {
+      "name": "fsharp-argu-idiomatic-cli",
+      "category": "languages/fsharp",
+      "path": "skills/languages/fsharp/fsharp-argu-idiomatic-cli",
+      "description": "Build or review an F# command-line interface using Argu when that parser is selected by the project.",
+      "sources": [
+        "functional-skills:fsharp-argu-idiomatic-cli",
+        "assay:FSharpAssay"
+      ]
+    },
+    {
+      "name": "fsharp-bounded-pipelines-backpressure-sota",
+      "category": "languages/fsharp",
+      "path": "skills/languages/fsharp/fsharp-bounded-pipelines-backpressure-sota",
+      "description": "Design F# producer-consumer stages with measurable capacity, backpressure, completion, and failure ownership.",
+      "sources": [
+        "functional-skills:fsharp-bounded-pipelines-backpressure-sota",
+        "assay:FSharpAssay"
+      ]
+    },
+    {
+      "name": "fsharp-concurrency-async-parallelism-sota",
+      "category": "languages/fsharp",
+      "path": "skills/languages/fsharp/fsharp-concurrency-async-parallelism-sota",
+      "description": "Choose and implement F# task, async, streaming, and parallel computation with explicit cancellation and lifetime ownership.",
+      "sources": [
+        "functional-skills:fsharp-concurrency-async-parallelism-sota",
+        "assay:FSharpAssay"
+      ]
+    },
+    {
+      "name": "fsharp-concurrency-library-compass-sota",
+      "category": "languages/fsharp",
+      "path": "skills/languages/fsharp/fsharp-concurrency-library-compass-sota",
+      "description": "Evaluate F# concurrency libraries against required scheduling, streaming, cancellation, and operational constraints.",
+      "sources": [
+        "functional-skills:fsharp-concurrency-library-compass-sota",
+        "assay:FSharpAssay"
+      ]
+    },
+    {
+      "name": "fsharp-etl-implementation-sota",
+      "category": "languages/fsharp",
+      "path": "skills/languages/fsharp/fsharp-etl-implementation-sota",
+      "description": "Implement restartable F# ETL stages with typed contracts, explicit adapters, and retained quality evidence.",
+      "sources": [
+        "functional-skills:fsharp-etl-implementation-sota",
+        "assay:FSharpAssay"
+      ]
+    },
+    {
+      "name": "fsharp-etl-runtime-performance-sota",
+      "category": "languages/fsharp",
+      "path": "skills/languages/fsharp/fsharp-etl-runtime-performance-sota",
+      "description": "Measure and improve F# ETL throughput and memory while retaining data, cancellation, and restart contracts.",
+      "sources": [
+        "functional-skills:fsharp-etl-runtime-performance-sota",
+        "assay:FSharpAssay"
+      ]
+    },
+    {
+      "name": "fsharp-oracle-data-access",
+      "category": "languages/fsharp",
+      "path": "skills/languages/fsharp/fsharp-oracle-data-access",
+      "description": "Implement F# Oracle data access with explicit mapping, bind parameters, owned resource lifetimes, and precise failure handling.",
+      "sources": [
+        "functional-skills:fsharp-oracle-data-access",
+        "assay:FSharpAssay"
+      ]
+    },
+    {
+      "name": "fsharp-vs-frontier",
+      "category": "languages/fsharp",
+      "path": "skills/languages/fsharp/fsharp-vs-frontier",
+      "description": "Compare F# capabilities with another language for an actual modelling, concurrency, or interoperability decision.",
+      "sources": [
+        "functional-skills:fsharp-vs-frontier",
+        "assay:FSharpAssay"
+      ]
+    },
+    {
+      "name": "fsharp-working-set",
+      "category": "languages/fsharp",
+      "path": "skills/languages/fsharp/fsharp-working-set",
+      "description": "Select F# libraries and patterns for a concrete Python-to-F# migration or F# capability gap.",
+      "sources": [
+        "functional-skills:fsharp-working-set",
+        "assay:FSharpAssay"
+      ]
+    },
+    {
+      "name": "functional-csharp",
+      "category": "languages/csharp",
+      "path": "skills/languages/csharp/functional-csharp",
+      "description": "Model C# domain behavior with explicit alternatives, validated values, and isolated effects while respecting the project compiler and framework.",
+      "sources": [
+        "functional-skills:functional-csharp",
+        "assay:CSharpAssay",
+        "assay:CSharpAssay.Playground"
+      ]
+    },
+    {
+      "name": "functional-domain-modeling",
+      "category": "engineering/domain-modeling",
+      "path": "skills/engineering/domain-modeling/functional-domain-modeling",
+      "description": "Design domain types, invariants, workflows, and boundary mappings from business requirements.",
+      "sources": [
+        "functional-skills:functional-domain-modeling"
+      ]
+    },
+    {
+      "name": "html-accessibility",
+      "category": "communication/web",
+      "path": "skills/communication/web/html-accessibility",
+      "description": "Author or review HTML semantics, forms, keyboard interaction, and accessibility evidence for web interfaces.",
+      "sources": [
+        "assay:HTML5Assay"
+      ]
+    },
+    {
+      "name": "idiomatic-bash",
+      "category": "automation/bash",
+      "path": "skills/automation/bash/idiomatic-bash",
+      "description": "Write or review Bash scripts with correct quoting, status handling, cleanup, and safe process arguments.",
+      "sources": [
+        "functional-skills:idiomatic-bash"
+      ]
+    },
+    {
+      "name": "idiomatic-code",
+      "category": "engineering/domain-modeling",
+      "path": "skills/engineering/domain-modeling/idiomatic-code",
+      "description": "Review cross-language domain modelling and effect boundaries when the task explicitly spans languages or asks for functional design.",
+      "sources": [
+        "functional-skills:idiomatic-code"
+      ]
+    },
+    {
+      "name": "idiomatic-cpp",
+      "category": "languages/cpp",
+      "path": "skills/languages/cpp/idiomatic-cpp",
+      "description": "Implement or review C++ with explicit ownership, RAII, validated values, and standard-compatible error outcomes.",
+      "sources": [
+        "functional-skills:idiomatic-cpp"
+      ]
+    },
+    {
+      "name": "idiomatic-java",
+      "category": "languages/java",
+      "path": "skills/languages/java/idiomatic-java",
+      "description": "Implement or review Java with records, sealed alternatives, explicit resource lifetimes, and bounded concurrency.",
+      "sources": [
+        "functional-skills:idiomatic-java"
+      ]
+    },
+    {
+      "name": "idiomatic-javascript",
+      "category": "languages/javascript",
+      "path": "skills/languages/javascript/idiomatic-javascript",
+      "description": "Write or review JavaScript with runtime validation, deliberate object ownership, and bounded asynchronous effects.",
+      "sources": [
+        "functional-skills:idiomatic-javascript",
+        "assay:JavaScriptAssay"
+      ]
+    },
+    {
+      "name": "idiomatic-kotlin",
+      "category": "languages/kotlin",
+      "path": "skills/languages/kotlin/idiomatic-kotlin",
+      "description": "Implement or review Kotlin with sealed outcomes, validated values, and cancellation-safe coroutine boundaries.",
+      "sources": [
+        "functional-skills:idiomatic-kotlin",
+        "assay:KotlinAssay"
+      ]
+    },
+    {
+      "name": "idiomatic-powershell",
+      "category": "automation/powershell",
+      "path": "skills/automation/powershell/idiomatic-powershell",
+      "description": "Write or review PowerShell automation using object pipelines, explicit native exit handling, and scoped side effects.",
+      "sources": [
+        "functional-skills:idiomatic-powershell"
+      ]
+    },
+    {
+      "name": "idiomatic-python",
+      "category": "languages/python",
+      "path": "skills/languages/python/idiomatic-python",
+      "description": "Implement or review Python with validated domain data, explicit expected failures, and resource-safe adapters.",
+      "sources": [
+        "functional-skills:idiomatic-python",
+        "assay:PythonAssay"
+      ]
+    },
+    {
+      "name": "idiomatic-rust",
+      "category": "languages/rust",
+      "path": "skills/languages/rust/idiomatic-rust",
+      "description": "Implement or review Rust with ownership-aware domain types, explicit Result outcomes, and bounded effects.",
+      "sources": [
+        "functional-skills:idiomatic-rust",
+        "assay:RustAssay"
+      ]
+    },
+    {
+      "name": "idiomatic-swift",
+      "category": "languages/swift",
+      "path": "skills/languages/swift/idiomatic-swift",
+      "description": "Implement or review Swift value models, exhaustive outcomes, and actor-aware concurrency at explicit boundaries.",
+      "sources": [
+        "functional-skills:idiomatic-swift",
+        "assay:SwiftAssay"
+      ]
+    },
+    {
+      "name": "idiomatic-typescript",
+      "category": "languages/typescript",
+      "path": "skills/languages/typescript/idiomatic-typescript",
+      "description": "Implement or review TypeScript with precise unions, checked external inputs, and explicit asynchronous ownership.",
+      "sources": [
+        "functional-skills:idiomatic-typescript",
+        "assay:TypeScriptAssay"
+      ]
+    },
+    {
+      "name": "information-retrieval-engineering",
+      "category": "data/retrieval",
+      "path": "skills/data/retrieval/information-retrieval-engineering",
+      "description": "Design search indexing, query processing, ranking, and update behavior from explicit information needs and corpus constraints.",
+      "sources": [
+        "pdf:1780769f34df"
+      ]
+    },
+    {
+      "name": "knowledge-graph-engineering",
+      "category": "knowledge/graphs",
+      "path": "skills/knowledge/graphs/knowledge-graph-engineering",
+      "description": "Build or revise a knowledge graph with scoped identity, explicit semantics, provenance, and query-driven quality checks.",
+      "sources": [
+        "pdf:348d06999cd5"
+      ]
+    },
+    {
+      "name": "linux-boot-uki-sota",
+      "category": "systems/linux",
+      "path": "skills/systems/linux/linux-boot-uki-sota",
+      "description": "Diagnose or change Linux boot, Secure Boot, initramfs, or unified kernel images using the host boot chain.",
+      "sources": [
+        "functional-skills:linux-boot-uki-sota"
+      ]
+    },
+    {
+      "name": "linux-containers-namespaces-sota",
+      "category": "systems/linux",
+      "path": "skills/systems/linux/linux-containers-namespaces-sota",
+      "description": "Reason about Linux container isolation using namespaces, cgroups, capabilities, mounts, and actual runtime settings.",
+      "sources": [
+        "functional-skills:linux-containers-namespaces-sota"
+      ]
+    },
+    {
+      "name": "linux-networking-sota",
+      "category": "systems/linux",
+      "path": "skills/systems/linux/linux-networking-sota",
+      "description": "Diagnose or configure Linux connectivity, routes, DNS, and firewalls using the host network manager.",
+      "sources": [
+        "functional-skills:linux-networking-sota"
+      ]
+    },
+    {
+      "name": "linux-observability-ebpf-sota",
+      "category": "systems/linux",
+      "path": "skills/systems/linux/linux-observability-ebpf-sota",
+      "description": "Investigate Linux performance with bounded measurements, perf, and eBPF where host capabilities allow.",
+      "sources": [
+        "functional-skills:linux-observability-ebpf-sota"
+      ]
+    },
+    {
+      "name": "linux-packaging-sota",
+      "category": "systems/linux",
+      "path": "skills/systems/linux/linux-packaging-sota",
+      "description": "Install or reproduce Linux tooling through the host package policy, trusted repositories, and project-scoped environments.",
+      "sources": [
+        "functional-skills:linux-packaging-sota"
+      ]
+    },
+    {
+      "name": "linux-permissions-acl-caps-sota",
+      "category": "systems/linux",
+      "path": "skills/systems/linux/linux-permissions-acl-caps-sota",
+      "description": "Diagnose Linux access failures and design narrow DAC, ACL, capability, and MAC permissions.",
+      "sources": [
+        "functional-skills:linux-permissions-acl-caps-sota"
+      ]
+    },
+    {
+      "name": "linux-process-cgroups-sota",
+      "category": "systems/linux",
+      "path": "skills/systems/linux/linux-process-cgroups-sota",
+      "description": "Investigate Linux process lifecycles, CPU/memory pressure, and cgroup resource limits.",
+      "sources": [
+        "functional-skills:linux-process-cgroups-sota"
+      ]
+    },
+    {
+      "name": "linux-storage-filesystems-sota",
+      "category": "systems/linux",
+      "path": "skills/systems/linux/linux-storage-filesystems-sota",
+      "description": "Diagnose or plan Linux mounts, filesystem capacity, snapshots, encryption, and recovery for an actual workload.",
+      "sources": [
+        "functional-skills:linux-storage-filesystems-sota"
+      ]
+    },
+    {
+      "name": "linux-systemd-sota",
+      "category": "systems/linux",
+      "path": "skills/systems/linux/linux-systemd-sota",
+      "description": "Create, debug, or harden systemd services, timers, and sockets on systems that use systemd.",
+      "sources": [
+        "functional-skills:linux-systemd-sota"
+      ]
+    },
+    {
+      "name": "linux-users-auth-hardening-sota",
+      "category": "systems/linux",
+      "path": "skills/systems/linux/linux-users-auth-hardening-sota",
+      "description": "Configure Linux service identities, privilege delegation, and SSH/PAM access for a specific host policy.",
+      "sources": [
+        "functional-skills:linux-users-auth-hardening-sota"
+      ]
+    },
+    {
+      "name": "modern-linux",
+      "category": "systems/linux",
+      "path": "skills/systems/linux/modern-linux",
+      "description": "Route Linux administration work using the host distribution, init system, capabilities, and operational constraints.",
+      "sources": [
+        "functional-skills:modern-linux"
+      ]
+    },
+    {
+      "name": "ontology-engineering",
+      "category": "knowledge/ontologies",
+      "path": "skills/knowledge/ontologies/ontology-engineering",
+      "description": "Develop or revise an ontology from competency questions with explicit logical semantics, reuse, and adequacy tests.",
+      "sources": [
+        "pdf:151c02fc1f93"
+      ]
+    },
+    {
+      "name": "oracle19c-to-elasticsearch-etl-sota",
+      "category": "data/pipelines",
+      "path": "skills/data/pipelines/oracle19c-to-elasticsearch-etl-sota",
+      "description": "Design a restartable Oracle-to-Elasticsearch bulk rebuild with snapshot, schema, document, and quality contracts.",
+      "sources": [
+        "functional-skills:oracle19c-to-elasticsearch-etl-sota"
+      ]
+    },
+    {
+      "name": "oracle19c-tsv-extract-sota",
+      "category": "data/oracle",
+      "path": "skills/data/oracle/oracle19c-tsv-extract-sota",
+      "description": "Extract Oracle snapshot chunks to an unambiguous TSV representation with typed schema and restart evidence.",
+      "sources": [
+        "functional-skills:oracle19c-tsv-extract-sota"
+      ]
+    },
+    {
+      "name": "parquet-duckdb-joinhouse-sota",
+      "category": "data/parquet-duckdb",
+      "path": "skills/data/parquet-duckdb/parquet-duckdb-joinhouse-sota",
+      "description": "Build reproducible Parquet and DuckDB transformations with explicit schemas, join cardinalities, spill budgets, and lineage.",
+      "sources": [
+        "functional-skills:parquet-duckdb-joinhouse-sota"
+      ]
+    },
+    {
+      "name": "retrieval-evaluation",
+      "category": "data/retrieval",
+      "path": "skills/data/retrieval/retrieval-evaluation",
+      "description": "Evaluate search or memory retrieval against held-out information needs, relevance judgments, access scope, and operational budgets.",
+      "sources": [
+        "pdf:1780769f34df",
+        "pdf:f93c6c0f5573"
+      ]
+    },
+    {
+      "name": "security-evidence",
+      "category": "engineering/security",
+      "path": "skills/engineering/security/security-evidence",
+      "description": "Investigate and remediate concrete security findings with scope, dependency provenance, safe boundaries, and retained verification evidence.",
+      "sources": [
+        "assay:SecurityAssay"
+      ]
+    },
+    {
+      "name": "stylish-fsharp",
+      "category": "languages/fsharp",
+      "path": "skills/languages/fsharp/stylish-fsharp",
+      "description": "Write or review F# domain and application code using discriminated unions, explicit outcomes, and clear effect boundaries.",
+      "sources": [
+        "functional-skills:stylish-fsharp",
+        "assay:FSharpAssay"
+      ]
+    }
+  ]
+}

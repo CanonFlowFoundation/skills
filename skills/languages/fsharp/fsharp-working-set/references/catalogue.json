@@ -1,0 +1,450 @@
+{
+  "meta": {
+    "title": "The F# Working Set",
+    "subtitle": "a discipline-driven Python→F# library catalogue",
+    "revision": "Φ",
+    "note": "Historical candidate inventory from functional-skills f9909563. Verify package identity, primary documentation, maintenance, license and target compatibility before selection. Signatures are sketches, not compilable APIs."
+  },
+  "categories": [
+    {
+      "cat": "Core & error handling",
+      "anchor": "toolz · functools · returns",
+      "items": [
+        {
+          "name": "FsToolkit.ErrorHandling",
+          "id": "FsToolkit.ErrorHandling",
+          "kind": "package",
+          "sig": "result { } : Result<'ok,'err>",
+          "use": "You want Result/Option/asyncResult CEs and traversals as the spine of every boundary.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "FSharpPlus",
+          "id": "FSharpPlus",
+          "kind": "package",
+          "sig": "Monoid 'm => 'm -> 'm -> 'm",
+          "use": "You want lawful, generic abstractions (functor/monad/monoid) across your own types.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "FSharpx.Collections",
+          "id": "FSharpx.Collections",
+          "kind": "package",
+          "sig": "'a seq -> PersistentVector<'a>",
+          "use": "You need persistent/immutable structures beyond what FSharp.Core ships.",
+          "status": "candidate-unverified"
+        }
+      ]
+    },
+    {
+      "cat": "JSON & serialization",
+      "anchor": "json · orjson · pydantic",
+      "items": [
+        {
+          "name": "FSharp.SystemTextJson",
+          "id": "FSharp.SystemTextJson",
+          "kind": "package",
+          "sig": "JsonSerializer : 'T <-> Utf8",
+          "use": "You're on System.Text.Json and want DUs/options/records to just work.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "Thoth.Json",
+          "id": "Thoth.Json.Net",
+          "kind": "package",
+          "sig": "Decoder<'T> -> string -> Result<'T,_>",
+          "use": "You want explicit, Elm-style codecs you control rather than reflection.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "FsCodec",
+          "id": "FsCodec.SystemTextJson",
+          "kind": "package",
+          "sig": "Event -> Codec -> ReadOnlyMemory<byte>",
+          "use": "Event-stream encode/decode with contract versioning (CDC/ES paths).",
+          "status": "candidate-unverified"
+        }
+      ]
+    },
+    {
+      "cat": "Parsing & validation",
+      "anchor": "pydantic · attrs · cerberus",
+      "items": [
+        {
+          "name": "Validus",
+          "id": "Validus",
+          "kind": "package",
+          "sig": "Validator<'i,'o> : 'i -> ValidationResult<'o>",
+          "use": "You want composable, accumulating validators returning a typed result.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "FSharp.Data",
+          "id": "FSharp.Data",
+          "kind": "package",
+          "sig": "[<Literal>] schema ⊢ ProvidedType",
+          "use": "Parse-at-the-boundary from CSV/JSON/XML/HTML samples via type providers.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "Refined (roll-your-own)",
+          "id": "— phantom types —",
+          "kind": "pattern",
+          "sig": "Refined<'T,'P> : 'raw -> Result<_,_>",
+          "use": "You need invariants as proofs at the edge — your own discipline, no package.",
+          "status": "candidate-unverified"
+        }
+      ]
+    },
+    {
+      "cat": "HTTP & web clients",
+      "anchor": "requests · httpx",
+      "items": [
+        {
+          "name": "FsHttp",
+          "id": "FsHttp",
+          "kind": "package",
+          "sig": "http { } : Async<Response>",
+          "use": "Any HTTP call — the DSL + CE make requests genuinely pleasant.",
+          "status": "candidate-unverified"
+        }
+      ]
+    },
+    {
+      "cat": "Web frameworks",
+      "anchor": "FastAPI · Flask · Django",
+      "items": [
+        {
+          "name": "Falco",
+          "id": "Falco",
+          "kind": "package",
+          "sig": "HttpHandler = HttpContext -> Task",
+          "use": "Lightweight, functional-first HTTP. Check required HTMX/OpenAPI capabilities against the chosen release.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "Oxpecker",
+          "id": "Oxpecker",
+          "kind": "package",
+          "sig": "EndpointHandler = HttpContext -> Task",
+          "use": "Candidate for functional endpoint routing; compare semantics and compatibility with the current stack.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "Giraffe",
+          "id": "Giraffe",
+          "kind": "package",
+          "sig": "HttpFunc -> HttpFunc",
+          "use": "Battle-tested combinator web on ASP.NET Core.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "Saturn",
+          "id": "Saturn",
+          "kind": "package",
+          "sig": "application { } : IWebHost",
+          "use": "You want a Rails/Django-shaped MVC convention layer over Giraffe.",
+          "status": "candidate-unverified"
+        }
+      ]
+    },
+    {
+      "cat": "Data & numerics",
+      "anchor": "pandas · numpy · pyarrow",
+      "items": [
+        {
+          "name": "Deedle",
+          "id": "Deedle",
+          "kind": "package",
+          "sig": "Frame<'row,'col>",
+          "use": "DataFrame/time-series work with a typed-ish frame and series algebra.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "Math.NET Numerics",
+          "id": "MathNet.Numerics",
+          "kind": "package",
+          "sig": "Matrix<float> -> Matrix<float>",
+          "use": "Linear algebra, distributions, FFT, solvers — the numpy/scipy core.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "FSharp.Stats",
+          "id": "FSharp.Stats",
+          "kind": "package",
+          "sig": "float[] -> Distribution",
+          "use": "Statistics, fitting, ML primitives with an F#-native API.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "Parquet.Net",
+          "id": "Parquet.Net",
+          "kind": "package",
+          "sig": "Stream <-> RowGroup[]",
+          "use": "Read/write Parquet directly (content-addressed columnar tier).",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "DuckDB.NET",
+          "id": "DuckDB.NET.Data.Full",
+          "kind": "package",
+          "sig": "sql -> IDataReader",
+          "use": "Embedded analytical SQL over Parquet/Arrow without a server.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "Plotly.NET",
+          "id": "Plotly.NET",
+          "kind": "package",
+          "sig": "Trace -> GenericChart",
+          "use": "Publication-grade interactive charts — the matplotlib/plotly answer.",
+          "status": "candidate-unverified"
+        }
+      ]
+    },
+    {
+      "cat": "Machine learning",
+      "anchor": "scikit-learn · pytorch · jax",
+      "items": [
+        {
+          "name": "ML.NET",
+          "id": "Microsoft.ML",
+          "kind": "package",
+          "sig": "IDataView -> ITransformer",
+          "use": "Classical ML pipelines (classification, regression) on .NET data.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "TorchSharp",
+          "id": "TorchSharp",
+          "kind": "package",
+          "sig": "Tensor -> Tensor",
+          "use": "Full libtorch bindings when you need real deep-learning tensors.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "DiffSharp / Furnace",
+          "id": "DiffSharp-cpu",
+          "kind": "package",
+          "sig": "(Tensor -> Tensor) -> grad",
+          "use": "F#-native differentiable programming and autodiff, idiomatic and composable.",
+          "status": "candidate-unverified"
+        }
+      ]
+    },
+    {
+      "cat": "Databases & SQL",
+      "anchor": "SQLAlchemy · psycopg",
+      "items": [
+        {
+          "name": "Dapper.FSharp",
+          "id": "Dapper.FSharp",
+          "kind": "package",
+          "sig": "select { } : Async<'T seq>",
+          "use": "Typed query CEs over Dapper without writing raw SQL strings.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "Donald",
+          "id": "Donald",
+          "kind": "package",
+          "sig": "IDbConnection -> 'T list",
+          "use": "Thin, functional ADO.NET wrapper — explicit, no magic.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "SqlHydra",
+          "id": "SqlHydra.Cli",
+          "kind": "tool",
+          "sig": "schema -> generated 'Types",
+          "use": "Generate F# records + typed query DSL straight from your DB schema.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "Npgsql",
+          "id": "Npgsql",
+          "kind": "package",
+          "sig": "NpgsqlConnection -> reader",
+          "use": "The Postgres driver underneath everything (catalog substrate).",
+          "status": "candidate-unverified"
+        }
+      ]
+    },
+    {
+      "cat": "Testing & properties",
+      "anchor": "pytest · hypothesis",
+      "items": [
+        {
+          "name": "Expecto",
+          "id": "Expecto",
+          "kind": "package",
+          "sig": "Test -> TestResult",
+          "use": "The runner — tests are values, parallel by default, great with FsCheck.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "FsCheck",
+          "id": "FsCheck",
+          "kind": "package",
+          "sig": "('a -> bool) -> Property",
+          "use": "Property-based testing — LWW/arity invariants live here.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "Hedgehog",
+          "id": "Hedgehog",
+          "kind": "package",
+          "sig": "Gen<'a> -> Property",
+          "use": "Property testing with integrated shrinking and explicit generators.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "Unquote",
+          "id": "Unquote",
+          "kind": "package",
+          "sig": "<@ expr @> -> step-by-step",
+          "use": "Assertions via quotations — failures show the reduced expression.",
+          "status": "candidate-unverified"
+        }
+      ]
+    },
+    {
+      "cat": "CLI · config · time · logging",
+      "anchor": "typer · pendulum · structlog",
+      "items": [
+        {
+          "name": "Argu",
+          "id": "Argu",
+          "kind": "package",
+          "sig": "argv -> ParseResults<'Arg>",
+          "use": "Declarative, typed command-line parsing from a DU spec.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "FsConfig",
+          "id": "FsConfig",
+          "kind": "package",
+          "sig": "reader -> Result<'Config,_>",
+          "use": "Bind environment/app config into typed records with validation.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "NodaTime",
+          "id": "NodaTime",
+          "kind": "package",
+          "sig": "Instant -> ZonedDateTime",
+          "use": "Any time/zone/duration logic — never touch raw DateTime again.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "Serilog",
+          "id": "Serilog",
+          "kind": "package",
+          "sig": "ILogger -> structured event",
+          "use": "Structured logging with rich sinks (or stay on a Writer-monad lineage).",
+          "status": "candidate-unverified"
+        }
+      ]
+    },
+    {
+      "cat": "Concurrency & streaming",
+      "anchor": "asyncio · kafka-python · faust",
+      "items": [
+        {
+          "name": "FSharp.Control.TaskSeq",
+          "id": "FSharp.Control.TaskSeq",
+          "kind": "package",
+          "sig": "taskSeq { } : IAsyncEnumerable<'a>",
+          "use": "Lazy async sequences — backfill firehoses and streamed readers.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "Hopac",
+          "id": "Hopac",
+          "kind": "package",
+          "sig": "Job<'a> -> Async<'a>",
+          "use": "High-throughput CSP-style concurrency when Async isn't enough.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "FsKafka",
+          "id": "FsKafka",
+          "kind": "package",
+          "sig": "ConsumerConfig -> KafkaConsumer",
+          "use": "Idiomatic Confluent.Kafka wrapper for batched consume/produce.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "Propulsion",
+          "id": "Propulsion",
+          "kind": "package",
+          "sig": "StreamEvent -> Async<unit>",
+          "use": "Stream scheduler: co-partitioned, checkpointed projection (CDC arm).",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "Equinox",
+          "id": "Equinox",
+          "kind": "package",
+          "sig": "Decider<'e,'s> -> Async<'r>",
+          "use": "Event-sourced deciders with consistent state over a store.",
+          "status": "candidate-unverified"
+        }
+      ]
+    },
+    {
+      "cat": "Toolchain & the rest",
+      "anchor": "black · poetry · jupyter · sympy",
+      "items": [
+        {
+          "name": "Fantomas",
+          "id": "fantomas",
+          "kind": "tool",
+          "sig": "unformatted -> formatted",
+          "use": "The formatter — the black/ruff of F#.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "Paket",
+          "id": "Paket",
+          "kind": "tool",
+          "sig": "paket.dependencies -> lock",
+          "use": "Deterministic, transitive-pinned dependency management.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": ".NET Interactive",
+          "id": "Microsoft.dotnet-interactive",
+          "kind": "tool",
+          "sig": "cell -> output",
+          "use": "Polyglot notebooks — the Jupyter story for F#.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "Math.NET Symbolics",
+          "id": "MathNet.Symbolics",
+          "kind": "package",
+          "sig": "Expression -> Expression",
+          "use": "Symbolic algebra/CAS when you need sympy-style manipulation.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "FSharp.Data.GraphQL",
+          "id": "FSharp.Data.GraphQL.Server",
+          "kind": "package",
+          "sig": "Schema -> Executor",
+          "use": "Build or consume GraphQL with an F#-typed schema.",
+          "status": "candidate-unverified"
+        },
+        {
+          "name": "Feliz + Fable",
+          "id": "Feliz",
+          "kind": "package",
+          "sig": "props -> ReactElement",
+          "use": "F# on the frontend — typed React via Fable (or Oxpecker.Solid).",
+          "status": "candidate-unverified"
+        }
+      ]
+    }
+  ]
+}

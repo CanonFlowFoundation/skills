@@ -1,0 +1,80 @@
+{
+  "recordedAt": "2026-11-16T02:03:26.733454+00:00",
+  "scope": "Collection format, links, temporary installation, helper regressions and complete Markdown code examples; not Assay requalification",
+  "structural": {
+    "skills": 53,
+    "systemSkillCreatorValidation": "Pass",
+    "collectionValidation": "Pass"
+  },
+  "regressionSuite": {
+    "status": "Pass",
+    "testCount": 18
+  },
+  "exampleResults": [
+    {
+      "language": "python",
+      "status": "Pass"
+    },
+    {
+      "language": "javascript",
+      "status": "Pass"
+    },
+    {
+      "language": "typescript",
+      "status": "Pass"
+    },
+    {
+      "language": "rust",
+      "status": "Pass"
+    },
+    {
+      "language": "swift",
+      "status": "Unavailable"
+    },
+    {
+      "language": "kotlin",
+      "status": "Pass"
+    },
+    {
+      "language": "java",
+      "status": "Pass"
+    },
+    {
+      "language": "cpp",
+      "status": "Pass"
+    },
+    {
+      "language": "fsharp",
+      "status": "Pass"
+    },
+    {
+      "language": "csharp",
+      "status": "Pass"
+    },
+    {
+      "language": "bash",
+      "status": "Pass"
+    }
+  ],
+  "toolVersions": {
+    "python": "Python 3.12.3",
+    "node": "v26.13.1",
+    "rust": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+    "java": "javac 21.0.13.0.3",
+    "cpp": "13.3.0",
+    "dotnet": "10.0.115",
+    "kotlin": "info: kotlinc-jvm 2.4.21 (JRE 21.0.13.0.3+1-1-24.04.1-Ubuntu)",
+    "bash": "GNU bash, version 5.2.21(1)-release (x86_64-pc-linux-gnu)",
+    "typescript": "Version 5.7.3"
+  },
+  "sourceAndRoutingReview": "Manual maintainer review; not independent model testing",
+  "unqualifiedScopes": [
+    "Dart/mobile device execution",
+    "PowerShell runtime",
+    "Browser/assistive technology interaction",
+    "Native preview union compiler lane",
+    "Assay product suites",
+    "Exhaustive book/diagram review"
+  ],
+  "exampleToolchainNote": "TypeScript 5.7.3 installed only in a temporary validation prefix; no global SDK or package configuration was changed."
+}
