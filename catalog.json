@@ -550,6 +550,17 @@
         "functional-skills:stylish-fsharp",
         "assay:FSharpAssay"
       ]
+    },
+    {
+      "name": "ux-behavioral-contracts",
+      "category": "communication/ux",
+      "path": "skills/communication/ux/ux-behavioral-contracts",
+      "description": "Design, implement or verify behavioral UX statecharts, 8-state screen coverage, design tokens, A2UI surfaces, and responsive accessibility budgets.",
+      "sources": [
+        "assay:UXAssay",
+        "assay:HTML5Assay",
+        "canonflow:canonflow-design"
+      ]
     }
   ]
 }

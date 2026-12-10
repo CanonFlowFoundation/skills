@@ -36,13 +36,13 @@ class CollectionTests(unittest.TestCase):
 
     def test_real_collection_covers_all_skills(self):
         rows = collection.validate(ROOT)
-        self.assertEqual(len(rows), 56)
-        self.assertEqual(len({row["name"] for row in rows}), 56)
+        self.assertEqual(len(rows), 57)
+        self.assertEqual(len({row["name"] for row in rows}), 57)
 
     def test_all_real_skills_install_with_identical_resources(self):
         rows = collection.validate(ROOT)
         collection.install(ROOT, rows, self.destination)
-        self.assertEqual(len(list(self.destination.iterdir())), 56)
+        self.assertEqual(len(list(self.destination.iterdir())), 57)
         for row in rows:
             source = ROOT / row["path"]
             for file in source.rglob("*"):
