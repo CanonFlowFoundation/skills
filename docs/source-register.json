@@ -1,5 +1,26 @@
 {
   "schemaVersion": 1,
+  "architecturePilot": {
+    "id": "canonflow:architecture-pilot",
+    "scope": "Original synthesis from the CanonFlow decision and dependency pilot. No private fixtures or session records are distributed.",
+    "sources": [
+      {
+        "document": "blueprint.md",
+        "sha256": "c8bb07af50ca1c6a9d9b5ff0e0b6c434c9a4816874b5d6a3779d3800d8adc72e",
+        "section": "Pilot evidence and economics of the brief"
+      },
+      {
+        "document": "guideline.md",
+        "sha256": "449c4dd4e0f56a19f7675975dedd22c071919610f0668f5ddbe11a87f02aebf2",
+        "section": "Sections 1 to 5"
+      },
+      {
+        "document": "blueprint-addendum.md",
+        "sha256": "06b622bdfa29a8ea7f1f47366a6d5eac294b10ef327a0a27b218f90c2b2ed6f7",
+        "section": "First trial and next experiments"
+      }
+    ]
+  },
   "functionalSkills": {
     "repository": "https://github.com/ArunNotFound/functional-skills",
     "revision": "f9909563a3607c7f15bada12a8ac83020f1038aa",

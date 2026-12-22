@@ -2,6 +2,69 @@
   "schemaVersion": 1,
   "skills": [
     {
+      "name": "cf-architecture-blueprint",
+      "category": "engineering/architecture",
+      "path": "skills/engineering/architecture/cf-architecture-blueprint",
+      "description": "Turn an architecture decision into a compact change brief and evidence plan. Use for boundary changes or pilot design. Skip routine edits with no architectural impact.",
+      "sources": [
+        "canonflow:architecture-pilot"
+      ]
+    },
+    {
+      "name": "change-impact-analysis",
+      "category": "engineering/architecture",
+      "path": "skills/engineering/architecture/change-impact-analysis",
+      "description": "Trace affected consumers across changes to shared inputs, build imports and contracts. Use when selecting the scope of a change or explaining a dependency path.",
+      "sources": [
+        "canonflow:architecture-pilot"
+      ]
+    },
+    {
+      "name": "context-budgeting",
+      "category": "engineering/architecture",
+      "path": "skills/engineering/architecture/context-budgeting",
+      "description": "Compare a short agent brief with a full packet. Measure input tokens, retries, review effort and missed obligations across matched tasks.",
+      "sources": [
+        "canonflow:architecture-pilot"
+      ]
+    },
+    {
+      "name": "decision-inheritance",
+      "category": "engineering/architecture",
+      "path": "skills/engineering/architecture/decision-inheritance",
+      "description": "Determine which reviewed rule applies to a consumer, revision and date. Identify exceptions, conflicts and missing decisions.",
+      "sources": [
+        "canonflow:architecture-pilot"
+      ]
+    },
+    {
+      "name": "evidence-reuse",
+      "category": "engineering/architecture",
+      "path": "skills/engineering/architecture/evidence-reuse",
+      "description": "Evaluate a prior passing receipt for optional reuse. Require permission, intact evidence and a full identity match.",
+      "sources": [
+        "canonflow:architecture-pilot"
+      ]
+    },
+    {
+      "name": "failure-memory",
+      "category": "engineering/architecture",
+      "path": "skills/engineering/architecture/failure-memory",
+      "description": "Retrieve a confirmed regression for a component and decision. Use to prevent recurrence or preserve a new reproducer.",
+      "sources": [
+        "canonflow:architecture-pilot"
+      ]
+    },
+    {
+      "name": "verification-planning",
+      "category": "engineering/architecture",
+      "path": "skills/engineering/architecture/verification-planning",
+      "description": "Map obligations to mandatory and optional checks. Compare verification plans by cost while preserving required coverage and exposing gaps.",
+      "sources": [
+        "canonflow:architecture-pilot"
+      ]
+    },
+    {
       "name": "application-change-lifecycle",
       "category": "engineering/verification",
       "path": "skills/engineering/verification/application-change-lifecycle",

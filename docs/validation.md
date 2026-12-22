@@ -4,11 +4,23 @@ Scope: this skill collection and its local tooling. These results do not requali
 
 ## Collection and installation
 
-Run `python3 scripts/collection.py validate` and `python3 -m unittest discover -s tests -v` from the repository root. The validator checks 56 catalogue entries, matching frontmatter/folder names, skill coverage, regular resource files, local links and portable self-contained skill references. It does not fetch external URLs.
+From the repository root, run `python3 scripts/collection.py validate`.
+Run `python3 -m unittest discover -s tests -v` for installation and behavior tests.
 
-The regression suite exercises all 56 real skills installed into a temporary flat destination with resource byte preservation, plus category selection, dry-run, unknown input, existing-folder refusal, broken/cross-skill links, unlisted skills, path/symlink refusal, copy/publish failure rollback, CLI selection and card-generation boundaries. No test installs into global agent folders.
+The validator checks 64 entries against skill folders and frontmatter.
+It verifies regular files, local links and portable references without fetching external URLs.
+The regression suite installs all 64 skills into a temporary flat destination and compares resource bytes.
+It exercises category selection, dry runs, destination collisions and unknown inputs.
+It tests broken references, unlisted skills, symlinks, unsafe paths and rollback after installation failures.
+It also exercises command-line selection and card generation. No test installs into global agent folders.
 
 The system skill-creator `quick_validate.py` is also run against every SKILL.md during the initial review. It checks SKILL.md format; it is not a vendored runtime dependency or a behavioral proof.
+
+## Architecture cases
+
+Run the [architecture checks](architecture.md) for the seven portable skills.
+The tests exercise installed helpers, graph traversal, coverage, receipt identity changes, scope and paired measurements.
+They use synthetic inputs. They cannot approve a release or establish productivity gains.
 
 ## Executable examples
 

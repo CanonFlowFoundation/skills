@@ -1,0 +1,13 @@
+Pair,Language,Change,Order,View,Candidate,Policy,Model,Input tokens incl retries,Output tokens,Input bytes if tokens unavailable,Tool seconds,Reviewer minutes,Clarification turns,Retries,Minutes of rework,Missed obligations,Critical misses,Incorrect alarms,Evidence reference
+1,C#,Direct dependency,1,Full packet,,,,,,,,,,,,,,,
+1,C#,Direct dependency,2,Brief,,,,,,,,,,,,,,,
+2,F#,Direct dependency,1,Brief,,,,,,,,,,,,,,,
+2,F#,Direct dependency,2,Full packet,,,,,,,,,,,,,,,
+3,C#,Imported dependency,1,Brief,,,,,,,,,,,,,,,
+3,C#,Imported dependency,2,Full packet,,,,,,,,,,,,,,,
+4,F#,Imported dependency,1,Full packet,,,,,,,,,,,,,,,
+4,F#,Imported dependency,2,Brief,,,,,,,,,,,,,,,
+5,C#,Configuration gap or inactive condition,1,Full packet,,,,,,,,,,,,,,,
+5,C#,Configuration gap or inactive condition,2,Brief,,,,,,,,,,,,,,,
+6,F#,Configuration gap or inactive condition,1,Brief,,,,,,,,,,,,,,,
+6,F#,Configuration gap or inactive condition,2,Full packet,,,,,,,,,,,,,,,

@@ -1,8 +1,10 @@
 # CanonFlow skills
 
-57 portable agent skills for language-specific functional development, data engineering, knowledge systems, Linux operations, automation, verification and technical communication.
+64 portable skills for software development, architecture, verification, data engineering, knowledge systems and technical communication.
 
-The collection refreshes all 40 skills from [ArunNotFound/functional-skills](https://github.com/ArunNotFound/functional-skills/tree/f9909563a3607c7f15bada12a8ac83020f1038aa), adds applicable lessons from the CanonFlow Assay projects, and initially introduced 13 skills covering six source works and seven missing building blocks. Three additional PostgreSQL, DuckDB 2.0 and OpenSearch engineering skills bring the current collection to 56. Skill guidance supports the user's chosen project and tools; it does not impose a universal functional profile or grant permission to publish, deploy or run untrusted commands.
+The collection builds on 40 skills from [functional-skills](https://github.com/ArunNotFound/functional-skills/tree/f9909563a3607c7f15bada12a8ac83020f1038aa) and lessons from CanonFlow Assay. Keep the project’s existing tools and permission boundaries.
+
+Use the [architecture guide and Gantt plan](docs/architecture.md) to choose among seven independent skills. Start with one change and its affected consumers.
 
 ## Find a skill
 
@@ -13,7 +15,7 @@ skills/
   languages/       fsharp csharp typescript javascript python rust swift kotlin java cpp dart
   data/            pipelines oracle postgres duckdb parquet-duckdb opensearch search retrieval governance architecture
   knowledge/       ontologies graphs memory
-  engineering/     domain-modeling verification security
+  engineering/     architecture domain-modeling verification security
   systems/linux/
   automation/      bash powershell
   communication/   web technical-english ux
@@ -24,6 +26,7 @@ Each named skill folder contains `SKILL.md` and only the references/resources it
 ```sh
 python3 scripts/collection.py list
 python3 scripts/collection.py list --category languages/fsharp
+python3 scripts/collection.py list --category engineering/architecture
 python3 scripts/collection.py list --category knowledge --json
 ```
 
