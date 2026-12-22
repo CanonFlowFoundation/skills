@@ -19,4 +19,11 @@ These are a maintainer's scenario review of the written guidance. They are not i
 | Clean scanner result with missing required test evidence | evidence-bounded-verification | Preserve missing evidence and the producer's verdict semantics; no invented Pass. |
 | Compare vector retrieval to lexical search | retrieval-evaluation | Freeze held-out needs and judgments, use equal scope/budget, and report relevance separately from answer support and leakage. |
 
+## Choosing a review method
+
+Use `cf-freehand` when a repair handoff would otherwise repeat long manifests.
+A truncated log can omit a failure in the middle. Check complete records locally.
+For a short status update, use the existing verified summary and retain its limits.
+Use `context-budgeting` for matched trials and `evidence-reuse` for optional receipt decisions.
+
 Installer selection is deterministic by supplied skill/category, not a semantic router. Future independent behavioral evaluation should record the model/environment and actual artifacts before claiming effectiveness.

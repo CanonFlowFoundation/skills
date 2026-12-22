@@ -1,0 +1,4 @@
+interface:
+  display_name: "CanonFlow Freehand"
+  short_description: "Keep review evidence local and measure context costs"
+  default_prompt: "Use $cf-freehand to prepare a focused CanonFlow recheck and estimate input savings."

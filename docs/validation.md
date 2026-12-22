@@ -7,9 +7,9 @@ Scope: this skill collection and its local tooling. These results do not requali
 From the repository root, run `python3 scripts/collection.py validate`.
 Run `python3 -m unittest discover -s tests -v` for installation and behavior tests.
 
-The validator checks 64 entries against skill folders and frontmatter.
+The validator checks 65 entries against skill folders and frontmatter.
 It verifies regular files, local links and portable references without fetching external URLs.
-The regression suite installs all 64 skills into a temporary flat destination and compares resource bytes.
+The regression suite installs all 65 skills into a temporary flat destination and compares resource bytes.
 It exercises category selection, dry runs, destination collisions and unknown inputs.
 It tests broken references, unlisted skills, symlinks, unsafe paths and rollback after installation failures.
 It also exercises command-line selection and card generation. No test installs into global agent folders.
@@ -21,6 +21,12 @@ The system skill-creator `quick_validate.py` is also run against every SKILL.md 
 Run the [architecture checks](architecture.md) for the seven portable skills.
 The tests exercise installed helpers, graph traversal, coverage, receipt identity changes, scope and paired measurements.
 They use synthetic inputs. They cannot approve a release or establish productivity gains.
+
+## Frozen review packets
+
+Run `python3 -m unittest discover -s tests -p test_freehand.py` for the installed helper.
+The cases cover both supported packet layouts and conflicting identities, prompts, files and links.
+A matching packet can still contain failed tests. The helper makes no review decision.
 
 ## Executable examples
 

@@ -1,5 +1,34 @@
 {
   "schemaVersion": 1,
+  "freehand": {
+    "id": "microsoft:freehand",
+    "repository": "https://github.com/microsoft/FreeHand",
+    "revision": "e8dfbed8698628f766c4ee719cbe7df94e4cf20e",
+    "license": "MIT",
+    "scope": "Original guidance and packet checker. No upstream code, model transcripts or private review data included.",
+    "sources": [
+      {
+        "document": "src/freehand/runtime/agent.py",
+        "section": "Tool output truncation, transcript recovery and usage accounting",
+        "sha256": "ccfc59672beae1195f8b7ab10fbb065c5a2a7ecf92516c3cbda3aa708a892365"
+      },
+      {
+        "document": "src/freehand/session.py",
+        "section": "Skill discovery and context_block",
+        "sha256": "969ff0e996592016f88fbd54114399e1b269806478a869a2a8918b2c0cfd3790"
+      },
+      {
+        "document": "docs/security.md",
+        "section": "Shell permissions and session data",
+        "sha256": "731b9612e07eeee598b6d95ed92205c415983441474b5ffad70bea99d23d0c31"
+      },
+      {
+        "document": "docs/benchmarks.md",
+        "section": "Comparable trials and cost estimates",
+        "sha256": "15e2e6b9e0ea87914fdba5b0561c519f597e33153a7ae3e452ad1545bb314184"
+      }
+    ]
+  },
   "architecturePilot": {
     "id": "canonflow:architecture-pilot",
     "scope": "Original synthesis from the CanonFlow decision and dependency pilot. No private fixtures or session records are distributed.",

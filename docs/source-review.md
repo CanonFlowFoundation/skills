@@ -1,5 +1,12 @@
 # Source review and attribution
 
+## Freehand
+
+[Microsoft Freehand](https://github.com/microsoft/FreeHand/tree/e8dfbed8698628f766c4ee719cbe7df94e4cf20e) informed the advice on context, tool output and cost.
+The [source register](source-register.json) records the reviewed revision and file digests.
+The packet checker implements the CanonFlow packet format independently.
+The skill preserves local approval boundaries. It needs no upstream runtime or credentials.
+
 ## Existing skills
 
 All 40 source skill folders are mapped in the migration map. Their entrypoints were rewritten to remove broken paths, stale router assumptions, overbroad triggers, unjustified correctness claims and preferences expressed as universal bans. The old README covered only part of the collection; its Windows-specific installation path and F#-only global constitution were not appropriate for this repository.

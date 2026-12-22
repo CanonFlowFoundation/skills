@@ -1,10 +1,13 @@
 # CanonFlow skills
 
-64 portable skills for software development, architecture, verification, data engineering, knowledge systems and technical communication.
+65 portable skills for software development, architecture, verification, data engineering, knowledge systems and technical communication.
 
 The collection builds on 40 skills from [functional-skills](https://github.com/ArunNotFound/functional-skills/tree/f9909563a3607c7f15bada12a8ac83020f1038aa) and lessons from CanonFlow Assay. Keep the project’s existing tools and permission boundaries.
 
 Use the [architecture guide and Gantt plan](docs/architecture.md) to choose among seven independent skills. Start with one change and its affected consumers.
+
+Use [cf-freehand](skills/engineering/verification/cf-freehand/SKILL.md) for long handoffs and repair reviews.
+It works with existing tools. It requires no model account or Freehand installation.
 
 ## Find a skill
 
