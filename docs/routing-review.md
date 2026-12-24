@@ -27,3 +27,14 @@ For a short status update, use the existing verified summary and retain its limi
 Use `context-budgeting` for matched trials and `evidence-reuse` for optional receipt decisions.
 
 Installer selection is deterministic by supplied skill/category, not a semantic router. Future independent behavioral evaluation should record the model/environment and actual artifacts before claiming effectiveness.
+
+## Workstream repair scenarios
+
+These are manual checks of the guidance against Workstream at `50e07ff`.
+
+| Request | Decision and observable check |
+| --- | --- |
+| A reviewer returns to the first commit after another update. | Use functional domain modeling. Preserve attachment history. If updates invalidate evidence, require a new attachment before acceptance. |
+| A repaired installer passes a missing-input test. | Use the application change lifecycle. Interrupt the swap and cleanup separately. Read and verify the surviving installation. |
+| Hashes match but the final test repeats an earlier symptom. | Use evidence-bounded verification. Keep the integrity result and check the independent transition rule through replay. |
+| Summarize a completed receipt for the owner. | Read the receipt, identity and limitations. Summarizing it requires no new publication, fault injection or gate decision. |

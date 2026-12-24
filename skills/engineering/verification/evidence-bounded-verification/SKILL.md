@@ -9,6 +9,8 @@ Identify the claim and the evidence needed to support it. Bind observations to s
 
 Separate readiness/doctor, static scan, executed verification and application assessment. Use the producer's actual verdicts and exit mapping; Assay tools do not all share identical command names or exit codes. Preserve Pass, Fail, Inconclusive and ToolFailure semantics without reducing missing coverage to a clean scan.
 
+Establish what a preview or dry-run actually checks. Rendering may succeed while the producer's admission check rejects the same input; keep both results and use a forbidden specimen when this boundary matters. A rendered artifact establishes neither admissibility nor successful execution.
+
 Missing roots, empty scope, unsupported syntax, unreadable input, stale identities and unexecuted required tests need explicit treatment. Retain known failures alongside missing evidence; do not discard one because another result has higher aggregate priority.
 
 Execute only reviewed command policies within the user's authorization. Literal executable/argument arrays avoid shell interpretation but still execute trusted local programs; they are not a hostile-process sandbox. Bound time/output and own process cleanup.

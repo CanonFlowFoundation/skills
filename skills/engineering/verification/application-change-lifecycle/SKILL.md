@@ -13,6 +13,8 @@ Implement the smallest coherent change, then execute retained and new acceptance
 
 Use targeted mutations when they answer a real confidence question: remove the new validation, break an old boundary, alter a calculation or bypass authorization. Execute each isolated mutation against unchanged tests, retain killed/survived/invalid outcomes and restore source. Mutation coverage is not proof of correctness.
 
+Exercise one user-visible path from input to outcome before expanding the change. Derive expected results from the requirement. A test that calls the production decision function to compute its own expectation can miss the defect. For staged updates, interrupt before publication and again during cleanup. Check which complete version remains usable after each failure.
+
 For package consumers, test an independently produced local archive rather than silently resolving source from the producer checkout. Record archive/source identity and installation conditions. A local archive exercise does not authorize a registry release.
 
 Finish with changed behavior, retained behavior, actual evidence, unresolved gaps and a short retrospective. Stop when agreed acceptance is met; do not expand into unrelated modernization or infinite mutation work.

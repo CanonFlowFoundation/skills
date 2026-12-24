@@ -812,5 +812,20 @@
         }
       ]
     }
-  ]
+  ],
+  "workstream": {
+    "repository": "kimi/workstream",
+    "revision": "50e07ff3acb3659687a152d4b9f88abfc18618c9",
+    "scope": "Preserve the verification guidance already distributed in these files. See Machine.fs, currentEvidence and installer.py, sync for the counterexamples in the routing review.",
+    "reviewedFiles": [
+      {
+        "path": "command-center/skills/engineering/verification/evidence-bounded-verification/SKILL.md",
+        "sha256": "ae55a20a4b1ee60a584729de4454e37db4825de5ae65dd386c800e60c436d684"
+      },
+      {
+        "path": "command-center/skills/engineering/verification/evidence-bounded-verification/references/claims.md",
+        "sha256": "47e7648d7615a72cf64211f776874e867da26bb28c8095ab4bd32c39273dc705"
+      }
+    ]
+  }
 }
