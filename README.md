@@ -1,10 +1,13 @@
 # CanonFlow skills
 
-65 portable skills for software development, architecture, verification, data engineering, knowledge systems and technical communication.
+66 portable skills for software development, architecture, verification, data engineering, knowledge systems and technical communication.
 
 The collection builds on 40 skills from [functional-skills](https://github.com/ArunNotFound/functional-skills/tree/f9909563a3607c7f15bada12a8ac83020f1038aa) and lessons from CanonFlow Assay. Keep the project’s existing tools and permission boundaries.
 
 Use the [architecture guide and Gantt plan](docs/architecture.md) to choose among seven independent skills. Start with one change and its affected consumers.
+
+Use [cf-distill](skills/engineering/research/cf-distill/SKILL.md) to turn research into reuse decisions and testable proposals.
+The [VERA example](skills/engineering/research/cf-distill/references/vera.md) traces a counting error to a proposed acceptance test.
 
 Use [cf-freehand](skills/engineering/verification/cf-freehand/SKILL.md) for long handoffs and repair reviews.
 It works with existing tools. It requires no model account or Freehand installation.
@@ -18,7 +21,7 @@ skills/
   languages/       fsharp csharp typescript javascript python rust swift kotlin java cpp dart
   data/            pipelines oracle postgres duckdb parquet-duckdb opensearch search retrieval governance architecture
   knowledge/       ontologies graphs memory
-  engineering/     architecture domain-modeling verification security
+  engineering/     architecture domain-modeling research verification security
   systems/linux/
   automation/      bash powershell
   communication/   web technical-english ux

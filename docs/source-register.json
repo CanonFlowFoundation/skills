@@ -1,5 +1,61 @@
 {
   "schemaVersion": 1,
+  "researchDistillation": {
+    "id": "canonflow:vera-distillation",
+    "scope": "Original synthesis of the VERA research method. Digests identify internal source material. The worked example contains no private lab records.",
+    "sources": [
+      {
+        "document": "VERA inspiration list",
+        "section": "Starting projects, companion and four groups",
+        "sha256": "5991b09b74a6e25af17d787ad89bf2b9448049e07b8bd5fd504b062e61a0093e"
+      },
+      {
+        "document": "Mechanism assessment",
+        "section": "Benefits, failure cases and dispositions",
+        "sha256": "8144bb84a2682e2da6f554bfd68ff68184dfaddc61cf1b5bf8ec3d0adc353992"
+      },
+      {
+        "document": "Capability map",
+        "section": "Responsibility boundaries and reuse decisions",
+        "sha256": "01b894d2e519c009c73975ac91e8179db5154f874b525c5b24bc1e49e3b19c7e"
+      },
+      {
+        "document": "Requirements synthesis",
+        "section": "R043, R044 and R049 acceptance checks",
+        "sha256": "a92ff6606bb9634cb82fab7f726fa21b9d7b1dc6364e020124905ee1ffaa3dc6"
+      },
+      {
+        "document": "Pilot scope",
+        "section": "Deferred capabilities and triggers",
+        "sha256": "46299bac0160513f0ccd3a187159dfc3845fab612eb0262da6b2a31ee4dd02d2"
+      },
+      {
+        "document": "Proposal catalogue",
+        "section": "Baseline range and direct source references",
+        "sha256": "372396e05c05971a2a794d8db23527b3ab0e819c079872bc594c45d114fac8e5"
+      },
+      {
+        "document": "Reconstruction experiment",
+        "section": "Section 4, controlled comparison",
+        "sha256": "99550e7a882af130ebdb801bd534e40e8c955a256daa1ec16779f591777a2a14"
+      },
+      {
+        "document": "Reuse catalogue",
+        "section": "Repository identities",
+        "sha256": "635a70ba22ab0073c30d41f3f4d9745e6e158e68c51a6a6c2d6d50760d963f5b"
+      },
+      {
+        "document": "Query guard observations",
+        "section": "Aggregation across detail records",
+        "sha256": "1b298c253a946a67c5720a95bd32c36cb5f7378fa27715f95969ccd661004255"
+      },
+      {
+        "document": "Synthetic counterexamples",
+        "section": "Duplicate totals and the zero distance check",
+        "sha256": "ad42bc6a7afd31fe993f43bfbaeab1217b7f9357604a122639c0cd49a71f3b1a"
+      }
+    ]
+  },
   "freehand": {
     "id": "microsoft:freehand",
     "repository": "https://github.com/microsoft/FreeHand",

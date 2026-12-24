@@ -7,9 +7,9 @@ Scope: this skill collection and its local tooling. These results do not requali
 From the repository root, run `python3 scripts/collection.py validate`.
 Run `python3 -m unittest discover -s tests -v` for installation and behavior tests.
 
-The validator checks 65 entries against skill folders and frontmatter.
+The validator checks 66 entries against skill folders and frontmatter.
 It verifies regular files, local links and portable references without fetching external URLs.
-The regression suite installs all 65 skills into a temporary flat destination and compares resource bytes.
+The regression suite installs all 66 skills into a temporary flat destination and compares resource bytes.
 It exercises category selection, dry runs, destination collisions and unknown inputs.
 It tests broken references, unlisted skills, symlinks, unsafe paths and rollback after installation failures.
 It also exercises command-line selection and card generation. No test installs into global agent folders.

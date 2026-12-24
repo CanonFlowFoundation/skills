@@ -1,5 +1,12 @@
 # Source review and attribution
 
+## Research distillation
+
+The [VERA example](../skills/engineering/research/cf-distill/references/vera.md) condenses a CanonFlow research exercise.
+The [source register](source-register.json) identifies the original notes and observations by digest.
+The example distinguishes a successful guard check from a correct business total.
+It describes a proposed comparison. The collection includes no private lab data or upstream code.
+
 ## Freehand
 
 [Microsoft Freehand](https://github.com/microsoft/FreeHand/tree/e8dfbed8698628f766c4ee719cbe7df94e4cf20e) informed the advice on context, tool output and cost.

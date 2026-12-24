@@ -65,6 +65,15 @@
       ]
     },
     {
+      "name": "cf-distill",
+      "category": "engineering/research",
+      "path": "skills/engineering/research/cf-distill",
+      "description": "Turn sources into reuse decisions, testable requirements and a pilot. Use for CanonFlow research synthesis or tracing how sources shaped a product. Skip routine summaries and implementation tasks.",
+      "sources": [
+        "canonflow:vera-distillation"
+      ]
+    },
+    {
       "name": "application-change-lifecycle",
       "category": "engineering/verification",
       "path": "skills/engineering/verification/application-change-lifecycle",

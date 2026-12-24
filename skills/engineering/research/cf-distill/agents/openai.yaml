@@ -1,0 +1,4 @@
+interface:
+  display_name: "CanonFlow Research Distillation"
+  short_description: "Turn source lists into decisions and testable requirements"
+  default_prompt: "Use $cf-distill to trace these sources to reusable ideas, proposed requirements and the smallest experiment that could disprove the main claim."
